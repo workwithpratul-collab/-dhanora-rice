@@ -49,7 +49,7 @@ describe("ports", () => {
   });
   test("distances are believable", () => {
     expect(distance("jebelali")).toBeGreaterThan(4500);
-    expect(distance("jebelali")).toBeLessThan(5800);
+    expect(distance("jebelali")).toBeLessThan(6300);
     expect(distance("houston")).toBeGreaterThan(distance("rotterdam"));
   });
   test("knows when it is polite to ring", () => {

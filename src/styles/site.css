@@ -63,6 +63,7 @@ table { border-collapse: collapse; width: 100%; } th, td { text-align: start; fo
 @media (max-width: 560px) {
   .top { height: 3.5rem; } .name { font-size: 1.15rem; gap: 0.4rem; } .name svg { height: 1.5rem; } .hero { min-height: 33rem; }
   .pic { aspect-ratio: 1000 / 2160; }
+  .pic.small { -webkit-mask-image: linear-gradient(#0000, #000 22%), linear-gradient(90deg, #0000, #000 8% 92%, #0000); mask-image: linear-gradient(#0000, #000 22%), linear-gradient(90deg, #0000, #000 8% 92%, #0000); }
   .say { padding-top: 3.7rem; } .hero h1 { font-size: 0.98rem; line-height: 1.35; } .hero h1 .tag { font-size: 0.85rem; margin: 0; }
   .line, :lang(fr) .line { font-size: clamp(1.45rem, min(7.3vw, 4.1vh), 2.1rem); line-height: 1.5; } :lang(hi) .line { font-size: clamp(1.35rem, min(6.4vw, 3.6vh), 1.8rem); } :lang(ar) .line { font-size: clamp(1.3rem, min(6.2vw, 3.5vh), 1.75rem); } .hint { font-size: 0.98rem; } .act { gap: 0.5rem 1rem; margin-top: 0.6rem; } .act p { font-size: 0.98rem; }
   .open :is(h1, .act, .hint) { display: none; } .open .line { font-size: 1.16rem !important; line-height: 1.62; margin: 0; }
@@ -73,4 +74,4 @@ table { border-collapse: collapse; width: 100%; } th, td { text-align: start; fo
 @media (max-height: 780px) and (min-width: 561px) { .say { padding-top: 4.4rem; } .open :is(.act, .hint) { display: none; } }
 .typing { min-height: 0; } .typing .note { display: none; }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
-@media print { @page { margin: 14mm; } body > :not(dialog), .shut, .tools, #ask, .sent { display: none !important; } dialog { position: static; width: auto; max-height: none; overflow: visible; } .sheet { display: block; padding: 0; } .paper { border: 0; padding: 0; } * { print-color-adjust: exact; -webkit-print-color-adjust: exact; } }
+@media print { @page { margin: 14mm; } body > :not(dialog), .shut, .tools, #ask, .sent { display: none !important; } html, body { background: #fff !important; } dialog { position: absolute; inset: 0 auto auto 0; margin: 0; width: 100%; max-height: none; overflow: visible; background: #fff; animation: none !important; } dialog::backdrop { display: none; } .sheet { display: block; padding: 0; } .paper { border: 0; padding: 0; } * { print-color-adjust: exact; -webkit-print-color-adjust: exact; } }

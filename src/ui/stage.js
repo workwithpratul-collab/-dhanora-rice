@@ -38,7 +38,7 @@ export function makeStage(root, up, free) {
     box.style.width = `${k * 100}%`;
     box.style.left = `${(1 - k) * 50}%`;
     box.style.bottom = `${-all * k * (s.base - 0.045)}px`;
-    box.classList.toggle("small", k < 0.99);
+    box.classList.toggle("small", k < 1);
   }
   new ResizeObserver(lay).observe(root);
   /** @param {string} name @param {"heap"|"goods"} sort @param {(box:HTMLElement)=>Promise<void>|void} [extra] */

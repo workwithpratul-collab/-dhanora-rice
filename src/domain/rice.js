@@ -22,19 +22,21 @@ export const PORTS = {
   houston: { at: [-94.98, 29.61], zone: "America/Chicago", add: [{ id: "mill", by: "we" }] },
 };
 export const FROM = /** @type {[number, number]} */ ([83.3, 17.69]); // Visakhapatnam
-const LANKA = [[82.5, 9], [80.6, 5.4]], HORN = [...LANKA, [73, 8.2], [52.5, 12.6], [45, 12.1], [43.3, 12.7]], MED = [...HORN, [38, 20.5], [34.2, 27.2], [32.6, 29.9], [32.3, 31.5], [24, 33.9], [11.4, 37.6], [2, 37], [-5.6, 35.95]];
-/** One usual way by sea. A sketch: the shipping line decides. @type {Record<string, number[][]>} */
+const LANKA = [[86, 12], [84.2, 2.6]], HORN = [...LANKA, [71, 7.2], [53.5, 13.6], [47, 11.8], [43.9, 11.9], [42.9, 13.4], [42, 15.2]], MED = [...HORN, [38.4, 20.4], [35.2, 26.5], [34.1, 27.8], [33.1, 28.8], [32.5, 29.8], [32.3, 31.2], [31.4, 33.2], [19, 34.4], [11.3, 37.6], [7, 38], [-1, 36.4], [-5.6, 35.95]];
+/** One usual way by sea, drawn with bent corners. A sketch: the shipping line decides. @type {Record<string, number[][]>} */
 export const ROUTES = {
-  cotonou: [...LANKA, [62, -14], [47, -29], [30, -34.6], [19.5, -35.8], [14, -29], [5, -6]],
-  mombasa: [...LANKA, [60, 0], [43, -3.6]],
-  jebelali: [...LANKA, [76.4, 8], [68, 17], [60.5, 23.6], [57.2, 25.6], [56.5, 26.4], [55.4, 25.7]],
-  jeddah: [...HORN, [40.6, 17.2]],
-  rotterdam: [...MED, [-9.9, 36.8], [-10, 43.6], [-5.6, 48.8], [0.4, 50.4], [2.2, 51.4]],
-  houston: [...MED, [-25, 34], [-60, 28.6], [-77.6, 26.9], [-80, 24.4], [-86, 25.6], [-94.5, 29.1]],
+  cotonou: [...LANKA, [62, -14], [48, -30], [31, -37], [17.5, -37.5], [12, -26], [4, -4]],
+  mombasa: [...LANKA, [62, -1], [44, -4]],
+  jebelali: [...LANKA, [75, 4], [68.5, 17.5], [61, 24], [57.4, 24.9], [56.7, 27.2], [55.3, 25.9]],
+  jeddah: [...HORN, [39.4, 19.8]],
+  rotterdam: [...MED, [-10.6, 35.6], [-10.8, 44.6], [-6.4, 49.6], [0.2, 50.2], [2.2, 51.6]],
+  houston: [...MED, [-25, 34], [-60, 28.6], [-77.9, 27.6], [-80.2, 23.9], [-86, 25.4], [-94, 28.6]],
 };
 /** Kilometres along a route, over the round earth. @param {string} port */
 export function distance(port) {
-  const L = [FROM, ...ROUTES[port], PORTS[port].at], r = Math.PI / 180;
+  const R = ROUTES[port], r = Math.PI / 180;
+  // the drawn line passes half way between its corners, so that is what gets measured
+  const L = [FROM, ...R.slice(1).map((p, i) => [(p[0] + R[i][0]) / 2, (p[1] + R[i][1]) / 2]), PORTS[port].at];
   let s = 0;
   for (let i = 1; i < L.length; i++) {
     const [a, b] = L[i - 1], [c, d] = L[i];

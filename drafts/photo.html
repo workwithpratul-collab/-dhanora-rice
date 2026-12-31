@@ -1,0 +1,37 @@
+<!doctype html>
+<!-- A trial, not part of the public site. Run npm run dev and open /drafts/photo.html -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>Rice photo trial</title>
+    <link rel="stylesheet" href="/src/styles/site.css" />
+    <style>main { max-width: 52rem; margin: auto; padding: 2rem 1.2rem; } canvas { width: 100%; height: auto; margin-top: 1rem; } input { display: block; margin: 1rem 0; } #say { font-size: 1.6rem; font-weight: 600; }</style>
+  </head>
+  <body>
+    <main>
+      <h1>Count the broken grains in a photo</h1>
+      <p>Spread a spoonful on something dark, so that no two grains touch. Hold the phone straight above and tap to focus. The photo stays on this device.</p>
+      <input type="file" id="f" accept="image/*" capture="environment" aria-label="Photo of rice" />
+      <p id="say" aria-live="polite"></p>
+      <canvas id="c"></canvas>
+    </main>
+    <script type="module">
+      import { count } from "/src/domain/count.js";
+      const f = document.querySelector("#f"), c = document.querySelector("#c"), say = document.querySelector("#say"), x = c.getContext("2d", { willReadFrequently: true });
+      f.addEventListener("change", async () => {
+        const im = await createImageBitmap(f.files[0]), k = Math.min(1, 1400 / Math.max(im.width, im.height));
+        c.width = im.width * k;
+        c.height = im.height * k;
+        x.drawImage(im, 0, 0, c.width, c.height);
+        const r = count(x.getImageData(0, 0, c.width, c.height));
+        for (const p of r.pieces) {
+          x.strokeStyle = p.joined ? "#4aa3ff" : p.broken ? "#ff4a3a" : "#3ddc84";
+          x.lineWidth = 3;
+          x.beginPath();
+          x.arc(p.x, p.y, p.long / 2 + 6, 0, 7);
+          x.stroke();
+        }
+        say.textContent = r.whole ? `${r.pieces.length} grains, ${r.broken} broken: about ${r.byArea.toFixed(0)}% by size.${r.joined ? ` ${r.joined} touch each other (blue) and were not counted.` : ""}` : "No separate grains found. Use a darker cloth and spread them out.";
+      });
+    </script>
+  </body>
+</html>
