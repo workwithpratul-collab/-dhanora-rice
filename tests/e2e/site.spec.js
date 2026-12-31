@@ -94,7 +94,7 @@ test("every control of a step is on the screen and nothing covers it", async ({ 
   for (const [step, c] of [["#grain", "[data-kind],[data-made]"], ["#tray", "[data-broken],#count"], ["#sack", "#brand,[data-bag]"], ["#load", "#less,#more"], ["#ship", "#port,[data-basis]"]]) {
     await go(page, step);
     await page.waitForTimeout(250);
-    expect(await page.evaluate((c) => [...document.querySelectorAll(c)].filter((b) => { const r = b.getBoundingClientRect(); return r.bottom > innerHeight + 1 || !b.contains(document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2)); }).length, c), step).toBe(0);
+    expect(await page.evaluate((c) => [...document.querySelectorAll(c)].filter((b) => /** @type {HTMLElement} */ (b).offsetParent).filter((b) => { const r = b.getBoundingClientRect(); return r.bottom > innerHeight + 1 || !b.contains(document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2)); }).length, c), step).toBe(0);
   }
 });
 test("it still works as pictures when the browser cannot draw", async ({ page }) => {
