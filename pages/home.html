@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="%lang%">
+  <head>
+<!-- part head -->
+    <title>{{t.home}}</title>
+    <meta name="description" content="{{d.home}}" />
+    <link rel="stylesheet" href="/src/styles/base.css" />
+    <link rel="stylesheet" href="/src/styles/home.css" />
+    <script type="module" src="/src/home.js"></script>
+  </head>
+  <body class="home" data-up="%up%">
+<!-- part top -->
+    <div class="ruler" id="ruler" role="img" aria-label="{{z.scale}}"><canvas></canvas></div>
+    <div class="stage" aria-hidden="true">
+      <div class="scene" data-scene="4"><picture><source media="(max-aspect-ratio: 4/5)" srcset="%up%load/ship-p.webp" /><img src="%up%load/ship-d.webp" alt="" loading="lazy" /></picture></div>
+      <div class="scene" data-scene="3"><picture><source media="(max-aspect-ratio: 4/5)" srcset="%up%load/box-50-p.webp" /><img src="%up%load/box-50-d.webp" alt="" loading="lazy" /></picture></div>
+      <div class="scene" data-scene="2"><img src="%up%load/sack-50.webp" alt="" loading="lazy" /></div>
+      <div class="scene" data-scene="1"></div>
+      <div class="scene" data-scene="0"><picture><source media="(max-aspect-ratio: 4/5)" srcset="%up%grain/first-p.webp" /><img src="%up%grain/first-d.webp" alt="" fetchpriority="high" /></picture></div>
+    </div>
+    <main id="main">
+      <section class="step" id="grain" aria-labelledby="h1">
+        <h1 id="h1">{{h1}}</h1>
+        <div class="low">
+          <p class="lead">{{h.sub}}</p>
+          <div class="pair">
+            <fieldset><legend>{{g.kind}}</legend><div class="opts">
+<!-- list kinds -->
+            </div></fieldset>
+            <fieldset><legend>{{g.made}}</legend><div class="opts">
+<!-- list made -->
+            </div></fieldset>
+          </div>
+        </div>
+      </section>
+      <section class="step" id="tray" aria-labelledby="h2t">
+        <div><h2 id="h2t">{{s.h}}</h2><p class="lead">{{s.p}}</p></div>
+        <div class="field" id="field"></div>
+        <div class="low">
+          <p class="out" id="out" aria-live="polite">{{s.rule}}</p>
+          <div class="row"><div class="opts" role="group" aria-label="{{s.pick}}">
+<!-- list broken -->
+          </div><button type="button" class="go" id="count" data-again="{{s.again}}" data-count="{{s.count}}">{{s.count}}</button></div>
+        </div>
+      </section>
+      <section class="step" id="sack" aria-labelledby="h2s">
+        <div><h2 id="h2s">{{b.h}}</h2><p class="lead">{{b.p}}</p></div>
+        <div class="low">
+          <div class="pair">
+            <div class="fld"><label for="brand">{{b.name}}</label><input id="brand" name="brand" maxlength="22" autocomplete="off" spellcheck="false" placeholder="{{b.yours}}" /></div>
+            <fieldset><legend>{{b.size}}</legend><div class="opts">
+<!-- list bags -->
+            </div></fieldset>
+          </div>
+        </div>
+      </section>
+      <section class="step" id="load" aria-labelledby="h2c">
+        <div><h2 id="h2c"></h2><p class="lead" id="loadp"></p></div>
+        <div class="low">
+          <p class="tally" id="tally"></p>
+          <div class="many" role="group" aria-label="{{c.many}}"><span>{{c.many}}</span><button type="button" id="less" aria-label="{{c.less}}">−</button><output id="boxes">1</output><button type="button" id="more" aria-label="{{c.more}}">+</button></div>
+          <p class="out" id="all" aria-live="polite"></p>
+        </div>
+      </section>
+      <section class="step ship" id="ship" aria-labelledby="h2p">
+        <div><h2 id="h2p">{{p.h}}</h2></div>
+        <div class="low">
+          <div class="pair">
+            <div class="fld"><label for="port">{{p.to}}</label><select id="port">
+<!-- list ports -->
+            </select></div>
+            <fieldset><legend>{{p.price}}</legend><div class="opts">
+<!-- list basis -->
+            </div></fieldset>
+          </div>
+        </div>
+      </section>
+      <section class="sheet" id="order" aria-labelledby="h2q">
+        <h2 id="h2q">{{q.h}}</h2>
+        <div class="paper">
+          <dl id="lines"></dl>
+          <div class="docs"><h3>{{p.papers}}</h3><ul id="docs"></ul></div>
+        </div>
+        <form id="ask" novalidate>
+          <div class="fld"><label for="who">{{q.who}}</label><input id="who" name="who" autocomplete="organization" required /><p class="err" id="ewho"></p></div>
+          <div class="fld"><label for="reach">{{q.reach}}</label><input id="reach" name="reach" autocomplete="email" inputmode="email" required /><p class="err" id="ereach"></p></div>
+          <button type="submit" class="go">{{q.send}}</button>
+          <label class="tick"><input type="checkbox" name="sample" id="sample" /><span>{{q.sample}}</span></label>
+          <p class="small">{{q.note}}</p>
+        </form>
+        <div class="sent" id="sent" hidden tabindex="-1"><h3></h3><p></p><a class="go" href="%home%office/">{{q.see}}</a></div>
+      </section>
+    </main>
+<!-- part end -->
+  </body>
+</html>
