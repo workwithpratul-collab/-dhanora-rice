@@ -39,10 +39,10 @@ for (const f of files)
 const MB = 1024 * 1024;
 const budgets = [
   // what a phone needs before the rice can fall
-  ["public/grain/pour-p.mp4", 1.3 * MB],
-  ["public/grain/first-p.webp", 0.08 * MB],
-  ["src/fonts", 0.24 * MB],
-  ["public", 7 * MB],
+  ["public/art/rice-ir64-parboiled-5-p.webp", 0.2 * MB],
+  ["public/art/rice-ir64-parboiled-5-d.webp", 0.35 * MB],
+  ["src/fonts", 0.3 * MB],
+  ["public", 14 * MB],
 ];
 for (const [dir, max] of budgets) {
   if (!existsSync(dir)) continue;
@@ -52,7 +52,8 @@ for (const [dir, max] of budgets) {
 }
 
 
-for (const f of ["grain/grains.webp", "grain/faces.webp", ...["d", "p"].flatMap((k) => [`grain/pour-${k}.mp4`, `grain/first-${k}.webp`, `grain/last-${k}.webp`, `load/box-0-${k}.webp`, `load/box-25-${k}.webp`, `load/box-50-${k}.webp`, `load/order-25-${k}.webp`, `load/order-50-${k}.webp`, `load/ship-${k}.webp`, `load/mine-${k}.webp`]), ...[5, 25, 50].flatMap((k) => [`load/sack-${k}.webp`, `load/cloth-${k}.webp`])])
+const RICE = ["ir64", "swarna", "sona"].flatMap((k) => ["raw", "parboiled"].flatMap((m) => [5, 15, 25, 100].map((b) => `rice-${k}-${m}-${b}`)));
+for (const f of [...["d", "p"].flatMap((k) => [...RICE, "goods-sacks", ...Array.from({ length: 20 }, (_, i) => `yard-${i + 1}`)].map((n) => `art/${n}-${k}.webp`)), "art/paddy-d.webp", "art/sacks-d.bin", "art/sacks-p.bin"])
   if (!existsSync(`public/${f}`)) problems.push(`Missing picture ${f}`);
 if (!readFileSync("pages/parts/end.html", "utf8").includes("{{concept}}")) problems.push("The concept label is gone");
 for (const f of readdirSync("pages").filter((f) => f.endsWith(".html"))) if (!readFileSync(`pages/${f}`, "utf8").includes("<!-- part end -->")) problems.push(`${f} has no concept label`);

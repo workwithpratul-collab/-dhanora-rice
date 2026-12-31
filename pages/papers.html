@@ -1,23 +1,28 @@
 <!doctype html>
-<html lang="%lang%">
+<html lang="%lang%" dir="%dir%">
   <head>
 <!-- part head -->
     <title>{{t.papers}} | {{name}}</title>
     <meta name="description" content="{{y.p}}" />
-    <link rel="stylesheet" href="/src/styles/base.css" />
-    <link rel="stylesheet" href="/src/styles/pages.css" />
     <script type="module" src="/src/page.js"></script>
   </head>
-  <body class="">
+  <body data-up="%up%">
 <!-- part top -->
     <main id="main">
-      <section class="wide"><img src="%up%load/ship-d.webp" alt="" width="1920" height="1080" /><h1>{{y.h}}</h1><p>{{y.p}}</p></section>
-      <section class="part"><h2>{{y.all}}</h2><ol class="docs">
-<!-- list all -->
-      </ol></section>
+      <section class="first short"><h1>{{y.h}}</h1><p>{{y.p}}</p></section>
       <section class="part"><h2>{{y.more}}</h2><ul class="ports">
 <!-- list more -->
-      </ul><p class="note"><a href="https://apeda.gov.in/Requirement_Export_Rice" rel="noopener">{{y.src}}</a></p></section>
+      </ul></section>
+      <section class="part"><h2>{{y.all}}</h2><ul class="list">
+<!-- list all -->
+      </ul></section>
+      <section class="part"><h2>{{y.ours}}</h2><ul class="list">
+<!-- list ours -->
+      </ul></section>
+      <section class="part"><h2>{{y.prices}}</h2><p>{{y.prices.t}}</p></section>
+      <section class="part"><h2>{{y.src}}</h2><ul class="srcs" dir="ltr">
+<!-- list sources -->
+      </ul></section>
     </main>
 <!-- part end -->
   </body>

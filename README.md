@@ -1,10 +1,10 @@
 # Dhanora Rice (concept)
 
-A concept website, order builder and enquiry board for a fictional rice exporter in Raipur, in English and Hindi. Every picture is a 3D render made for this project.
+A concept website, order builder and enquiry board for a fictional rice exporter in Raipur, in English, Hindi, French and Arabic. Every picture is a 3D render made for this project.
 
 **Live:** https://workwithpratul-collab.github.io/-dhanora-rice/
 
-The page starts on one grain of rice and pulls back: a tray where you count the broken grains, a sack with your own name printed on it, a container that fills sack by sack, and a ship with your boxes lit up. A ruler along the top always shows the true scale. At the end the whole order sits on one page.
+The first page is one sentence: *Send me 2 containers of parboiled IR-64, 5% broken, in 50 kg jute sacks printed YOUR BRAND, to Cotonou.* Tap any gold words and the picture answers: the grain, the broken share, your name printing on the sacks, containers you can count, the way by sea and the papers that port asks for. It ends as one page that can be printed, sent as a link or asked for.
 
 ## Run it
 
@@ -24,11 +24,13 @@ Pushing to `main` runs every check and then publishes.
 | Folder | What is in it |
 |---|---|
 | `src/domain/rice.js` | Rice, limits, sacks, ports, papers, enquiries. No page access, always tested |
-| `src/stage/` | The tray, the sack, the container and the ship |
-| `src/home.js` | The first page: pulling back, choosing, sending |
-| `tools/words.py` | Every word, English beside Hindi. Run it after a change |
-| `tools/fonts.py` | Cuts the fonts to the letters in use. Run it after new Hindi words |
-| `pages/` | Page templates. Both languages come from here |
+| `src/ui/stage.js` | The one picture behind the sentence, and the map |
+| `src/ui/print.js` | Prints the buyer's name on the cloth of the sacks |
+| `src/home.js` | The sentence, the choices and the order page |
+| `tools/words.py` | Every word in four languages. Run it after a change |
+| `tools/fonts.py` | Cuts the fonts to the letters in use. Run it after new words |
+| `tools/art.py` | Turns finished renders into the site's pictures |
+| `pages/` | Page templates. All languages come from here |
 | `tools/rice/` | The Blender scripts that made the pictures |
 
 Read [DECISIONS.md](DECISIONS.md) for why it is built this way and [docs/HANDOVER.md](docs/HANDOVER.md) for what a real exporter has to supply.

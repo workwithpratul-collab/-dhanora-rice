@@ -1,21 +1,22 @@
 <!doctype html>
-<html lang="%lang%">
+<html lang="%lang%" dir="%dir%">
   <head>
 <!-- part head -->
     <title>{{t.check}} | {{name}}</title>
     <meta name="description" content="{{v.p}}" />
-    <link rel="stylesheet" href="/src/styles/base.css" />
-    <link rel="stylesheet" href="/src/styles/pages.css" />
     <script type="module" src="/src/page.js"></script>
   </head>
-  <body class="">
+  <body data-up="%up%">
 <!-- part top -->
     <main id="main">
-      <section class="wide"><img src="%up%grain/last-d.webp" alt="" width="1600" height="900" /><h1>{{v.h}}</h1><p>{{v.p}}</p></section>
-      <section class="part"><div class="scroll" tabindex="0" role="region" aria-label="{{v.what}}">
+      <section class="first short"><h1>{{v.h}}</h1><p>{{v.p}}</p></section>
+      <section class="band see" id="see"><h2>{{v.see}}</h2><p>{{v.see.t}}</p>
+<!-- list grades -->
+        <picture><source media="(max-width: 560px)" srcset="%up%art/rice-ir64-raw-5-d.webp" /><img src="%up%art/rice-ir64-raw-5-d.webp" alt="" width="1920" height="1080" /></picture></section>
+      <section class="part"><h2>{{v.what}}</h2><div class="scroll" tabindex="0" role="region" aria-label="{{v.what}}">
 <!-- list limits -->
-      </div><p class="note">{{s.rule}}</p></section>
-      <section class="part jute"><h2>{{v.who}}</h2><p>{{v.who.t}}</p></section>
+      </div><p class="note">{{v.rule}}</p></section>
+      <section class="part"><h2>{{v.who}}</h2><p>{{v.who.t}}</p></section>
     </main>
 <!-- part end -->
   </body>

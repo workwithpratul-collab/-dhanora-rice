@@ -1,36 +1,81 @@
-import { readFileSync } from "node:fs";
-import { describe, expect, it } from "vitest";
-import { BROKEN, PIECES, PORTS, START, TONNES, WHOLES, VARIANTS, bagsIn, check, order, papers, sample, samples, there, waiting } from "../../src/domain/rice.js";
+import { describe, expect, test } from "vitest";
+import words from "../../src/data/words.json";
+import { BAGS, BROKEN, EVERY, KINDS, LANGS, MADE, OURS, PORTS, ROUTES, START, bagsIn, check, clean, distance, extra, guide, order, pack, samples, there, tonnes, unpack, waiting } from "../../src/domain/rice.js";
 
-describe("the sample on the tray", () => {
-  it("really holds the share of broken rice it says", () => {
-    for (const p of BROKEN) for (let i = 0; i < 20; i++) {
-      const s = sample(p);
-      expect(Math.abs(s.grams - p / 10)).toBeLessThan(0.02);
-      expect(s.pieces).toBe(s.grains.filter((g) => g.broken).length);
-      expect(s.grains.every((g) => g.v < VARIANTS && g.broken === g.v >= WHOLES)).toBe(true);
+describe("an order", () => {
+  test("a container holds 26 tonnes, whatever the sack", () => {
+    for (const kg of Object.keys(BAGS).map(Number)) expect(bagsIn(kg) * kg).toBe(26000);
+    expect(tonnes(3)).toBe(78);
+  });
+  test("goes into an address and comes back the same", () => {
+    const o = { ...START, kind: "sona", made: "raw", broken: 100, bag: 5, brand: "राजा ~ 50%", boxes: 20, port: "other", place: "Port d’Éxemple", basis: "cif" };
+    expect(unpack(pack(o))).toEqual(o);
+  });
+  test("a damaged address never breaks the page", () => {
+    for (const s of ["", "%", "~~~~", "999~x~y~3~7~moon~fob~<script>", "-1~ir64", "__proto__~constructor~toString"]) {
+      const o = unpack(s);
+      expect(Object.keys(KINDS)).toContain(o.kind);
+      expect(Object.keys(MADE)).toContain(o.made);
+      expect(BROKEN).toContain(o.broken);
+      expect(o.boxes).toBeGreaterThan(0);
+      expect(o.brand).not.toMatch(/[<>]/);
+      expect(guide(o).tonne).toBeGreaterThan(200);
     }
   });
-  it("only calls a piece broken when less than three quarters is left", () => expect(Math.max(...PIECES)).toBeLessThan(0.75));
+  test("a name keeps only what can be printed", () => expect(clean("  A\u0000  <b>B ", 18)).toBe("A bB "));
 });
-it("fills a container by weight", () => { expect([bagsIn(50), bagsIn(25), bagsIn(5)]).toEqual([520, 1040, 5200]); expect((bagsIn(50, 3) * 50) / 1000).toBe(3 * TONNES); });
-it("adds the papers a country asks for", () => { expect(papers({ ...START, port: "jeddah" })).toContain("sfda"); expect(papers({ ...START, port: "rotterdam" })).toContain("eic"); expect(papers({ ...START, port: "mombasa" })).toHaveLength(4); });
-describe("the board", () => {
-  it("puts the biggest unanswered order first", () => { const l = order(samples(1e12)); expect(l.map((x) => x.order.boxes)).toEqual([12, 4, 6, 2]); expect(waiting(l)).toBe(16 * TONNES); });
-  it("knows when it is polite to call", () => {
-    const at = new Date("2027-01-06T04:30:00Z"); // ten in the morning in India, a Wednesday
-    expect(there("jebelali", at, "en")).toMatchObject({ clock: "08:30", open: false });
-    expect(there("houston", at, "en").open).toBe(false);
-    expect(there("mombasa", new Date("2027-01-06T09:00:00Z"), "en").open).toBe(true);
-    for (const p of Object.keys(PORTS)) expect(there(/** @type {any} */ (p), at, "hi").clock.length).toBeGreaterThan(3);
+describe("guide prices", () => {
+  test("the two published grades sit inside the published range, before the sack", () => {
+    expect(guide({ ...START, bag: 25 }).tonne).toBeGreaterThanOrEqual(398);
+    expect(guide({ ...START, bag: 25 }).tonne).toBeLessThanOrEqual(404);
+    const raw = guide({ ...START, made: "raw", bag: 25 }).tonne;
+    expect(raw).toBeGreaterThanOrEqual(400);
+    expect(raw).toBeLessThanOrEqual(407);
+  });
+  test("more broken rice is never dearer", () => {
+    for (const kind of Object.keys(KINDS)) {
+      const P = BROKEN.map((broken) => guide({ ...START, kind, broken }).tonne);
+      expect(P).toEqual(P.toSorted((a, b) => b - a));
+    }
   });
 });
-it("takes an email or a number, and nothing else", () => {
-  expect(check({ who: "Ann", reach: "ann@shop.co" })).toEqual({});
-  expect(check({ who: "Ann", reach: "+229 97 00 00 00" })).toEqual({});
-  expect(Object.keys(check({ who: "", reach: "hello" }))).toEqual(["who", "reach"]);
+describe("ports", () => {
+  test("each has a route, a place on the map and at least one paper", () => {
+    for (const p of Object.keys(PORTS)) {
+      expect(ROUTES[p].length).toBeGreaterThan(1);
+      expect(extra({ ...START, port: p }).length).toBeGreaterThan(0);
+    }
+    expect(extra({ ...START, port: "other" })).toEqual([]);
+  });
+  test("distances are believable", () => {
+    expect(distance("jebelali")).toBeGreaterThan(4500);
+    expect(distance("jebelali")).toBeLessThan(5800);
+    expect(distance("houston")).toBeGreaterThan(distance("rotterdam"));
+  });
+  test("knows when it is polite to ring", () => {
+    expect(there("cotonou", new Date("2026-12-31T10:00:00Z"), "en")).toMatchObject({ clock: "11:00", open: true });
+    expect(there("houston", new Date("2026-12-31T10:00:00Z"), "ar")?.open).toBe(false);
+    expect(there("other", new Date(), "en")).toBeNull();
+  });
 });
-it("has every phrase in both languages, with the same gaps", () => {
-  const W = JSON.parse(readFileSync("src/data/words.json", "utf8")), gaps = (/** @type {string} */ s) => (s.match(/\{\w+\}/g) ?? []).sort();
-  for (const [k, v] of Object.entries(W)) { expect(v.en && v.hi, k).toBeTruthy(); expect(gaps(v.hi), k).toEqual(gaps(v.en)); }
+test("a form needs a name and a real way to answer", () => {
+  expect(check({ who: "A", reach: "x" })).toEqual({ who: true, reach: true });
+  expect(check({ who: "Test", reach: "+229 01 23 45 67" })).toEqual({});
+  expect(check({ who: "Test", reach: "a@b.co" })).toEqual({});
+});
+test("the biggest unanswered order comes first", () => {
+  const L = order(samples(Date.now()));
+  expect(L[0].order.boxes).toBe(12);
+  expect(waiting(L)).toBe(16 * 26);
+});
+test("every phrase is there in four languages with the same blanks", () => {
+  const W = /** @type {Record<string, Record<string, string>>} */ (words);
+  for (const [k, v] of Object.entries(W)) {
+    const blanks = (/** @type {string} */ s) => [...s.matchAll(/\{\w+\}/g)].map(String).sort().join();
+    for (const l of LANGS) {
+      expect(v[l], `${k} ${l}`).toBeTruthy();
+      if (!k.startsWith("box.")) expect(blanks(v[l]), `${k} ${l}`).toBe(blanks(v.en));
+    }
+  }
+  for (const a of [...EVERY, ...OURS, ...Object.values(PORTS).flatMap((p) => p.add.map((x) => x.id))]) expect(W[`a.${a}`]).toBeTruthy();
 });

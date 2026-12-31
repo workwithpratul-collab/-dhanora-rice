@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Concept website, order builder and enquiry board for a fictional rice exporter in Raipur, in Hindi and English.",
+  "description": "Concept website, order builder and enquiry board for a fictional rice exporter in Raipur, in English, Hindi, French and Arabic.",
   "engines": { "node": ">=22" },
   "scripts": {
     "dev": "vite",

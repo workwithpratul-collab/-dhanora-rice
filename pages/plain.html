@@ -1,30 +1,29 @@
 <!doctype html>
-<html lang="%lang%">
+<html lang="%lang%" dir="%dir%">
   <head>
 <!-- part head -->
     <title>{{t.plain}} | {{name}}</title>
-    <meta name="description" content="{{concept}}" />
-    <link rel="stylesheet" href="/src/styles/base.css" />
-    <link rel="stylesheet" href="/src/styles/pages.css" />
+    <meta name="description" content="{{x.how.t}}" />
     <script type="module" src="/src/page.js"></script>
   </head>
-  <body class="light">
+  <body data-up="%up%">
 <!-- part top -->
     <main id="main">
-      <article class="plain"><h1>{{x.h}}</h1><p>{{concept}}</p>
+      <section class="first short"><h1>{{x.h}}</h1><p>{{concept}}</p></section>
+      <article class="part plain"><h2>{{x.how}}</h2><p>{{x.how.t}} <a href="%home%">{{n.home}}</a></p>
         <h2>{{q.rice}}</h2>
 <!-- list zrice -->
         <h2>{{v.what}}</h2><div class="scroll" tabindex="0" role="region" aria-label="{{v.what}}">
 <!-- list limits -->
-        </div><p>{{s.rule}}</p>
+        </div><p>{{v.rule}}</p>
         <h2>{{x.sacks}}</h2>
 <!-- list zsacks -->
         <h2>{{y.all}}</h2><ul>
 <!-- list all -->
         </ul><h2>{{y.more}}</h2><ul>
 <!-- list more -->
-        </ul><h2>{{p.price}}</h2><ul><li>{{i.fob}}: {{i.fob.t}}</li><li>{{i.cif}}: {{i.cif.t}}</li></ul>
-        <h2>{{x.how}}</h2><p>{{x.how.t}} <a href="%home%">{{n.home}}</a></p>
+        </ul><h2>{{q.basis}}</h2><ul><li>{{i.fob}}. {{i.fob.t}}</li><li>{{i.cif}}. {{i.cif.t}}</li></ul>
+        <h2>{{y.prices}}</h2><p>{{y.prices.t}}</p>
       </article>
     </main>
 <!-- part end -->

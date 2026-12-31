@@ -1,6 +1,8 @@
 import { $ } from "./dom.js";
-/** The menu on a phone. On a wide screen the links are always there. */
-export function menu() {
+/** The menu on a phone, and the language on every page. @param {() => string} [order] what to carry over to the other language */
+export function menu(order) {
+  const l = /** @type {HTMLSelectElement|null} */ ($("#lang"));
+  l?.addEventListener("change", () => (location.href = l.value + (order ? `#${order()}` : "")));
   const b = $(".open-menu"), n = $("#menu");
   if (!b || !n) return;
   const set = (/** @type {boolean} */ on) => {

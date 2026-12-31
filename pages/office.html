@@ -1,17 +1,16 @@
 <!doctype html>
-<html lang="%lang%">
+<html lang="%lang%" dir="%dir%">
   <head>
 <!-- part head -->
     <title>{{t.office}} | {{name}}</title>
     <meta name="description" content="{{f.note}}" />
-    <link rel="stylesheet" href="/src/styles/base.css" />
-    <link rel="stylesheet" href="/src/styles/pages.css" />
     <script type="module" src="/src/page.js"></script>
   </head>
-  <body class="light">
+  <body data-up="%up%">
 <!-- part top -->
     <main id="main">
-      <div class="board"><h1>{{f.h}}</h1><p class="big" id="wait"></p><div id="leads" class="leads"></div><p class="note">{{f.note}} <button type="button" class="linky" id="clear">{{f.clear}}</button></p></div>
+      <section class="first short"><h1>{{f.h}}</h1><p class="big" id="wait"></p></section>
+      <div class="board"><div id="leads" class="leads"></div><p class="note">{{f.note}} <button type="button" class="linky" id="clear">{{f.clear}}</button></p></div>
     </main>
 <!-- part end -->
   </body>
