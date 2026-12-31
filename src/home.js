@@ -7,7 +7,7 @@ import { boxes, lang, num, t } from "./words.js";
 const PARTS = ["boxes", "rice", "broken", "bag", "brand", "port"];
 const need = (/** @type {string} */ s) => /** @type {any} */ ($(s));
 menu(() => pack(o));
-let o = location.hash.length > 5 ? unpack(location.hash.slice(1)) : { ...START, ...JSON.parse(get("dhanora.order") ?? "{}") };
+let o = location.hash.length > 5 ? unpack(location.hash.slice(1)) : unpack(pack({ ...START, ...JSON.parse(get("dhanora.sentence") ?? "{}") }));
 let open = "", seen = "rice";
 const stage = makeStage(need("#stage"), document.body.dataset.up ?? "./", () => need(".say").offsetTop + need(".say").offsetHeight + 14), hero = need("#hero"), panel = need("#panel"), slots = /** @type {Record<string, HTMLElement>} */ (Object.fromEntries($$("[data-part]", need("#line")).map((b) => [b.dataset.part, b])));
 
@@ -17,7 +17,7 @@ function write() {
   for (const [k, v] of Object.entries(says())) slots[k].textContent = v;
   need("#sum").textContent = t("sum", { t: num(tonnes(o.boxes)), n: num(bagsIn(o.bag, o.boxes)), p: num(guide(o).tonne) });
   stage.lay();
-  put("dhanora.order", JSON.stringify({ ...o, sample: false }));
+  put("dhanora.sentence", JSON.stringify({ ...o, sample: false }));
 }
 /** Every change goes through here. @param {Partial<typeof o>} x @param {string} part */
 function change(x, part) {
