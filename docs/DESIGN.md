@@ -1,10 +1,9 @@
 # Design
-
-**Idea.** One sentence is the whole order. One picture answers it.
-
-- **Colours.** Paddy green `#18392a` behind everything, husk gold `#ffc857` for what can be changed, rice white for words. Nothing else.
-- **Letters.** Anek (Latin and Devanagari, by Ek Type, made for Indian languages) and Readex Pro for Arabic. Weight, not colour or capitals, carries the order of importance.
-- **Pictures.** All made in Blender on one green studio sweep: `tools/rice/grains.py` (rice), `goods.py` (sacks and containers). `python3 tools/art.py <renders>` turns them into `public/art`.
-- **Fit.** Every picture knows where its subject stands and fits itself under the words (`lay` in `src/ui/stage.js`). A test holds this at eight screen sizes.
-- **Print.** `public/art/sacks-*.bin` says where each point of a sack lies on its flat cloth, so folds bend the letters (`src/ui/print.js`).
-- **Movement.** Only as an answer to a tap: a cross-fade, the ship sailing, the name printing. With reduced motion everything is instant.
+- **Idea:** a full exporter's site anybody can understand by scrolling. The order sentence is one section near the end, not the whole site.
+- **Colour:** the red of a gamcha `#a8232c`, paddy gold `#f2bb3b`, white and dark brown `#2b1210`, all taken from the farmer's photograph. The woven check is the only pattern.
+- **Letters:** Anek, and Readex Pro for Arabic. Headlines arrive thin and grow heavy, word by word.
+- **Opening:** two container doors swing open on the field, once per tab.
+- **Movement:** rice bins widen, step cards stack, two heaps share one sliding line, ships sail to the port you point at. No sound, no scroll film. With reduced motion the page is simply there.
+- **Photos:** farmer, mill and port were made with an image generator by Pratul. Rice, sacks and containers are Blender pictures; `tools/red.py` turned their green studio red.
+- **Print:** `public/art/sacks-*.bin` says where each point of a sack lies on its flat cloth, so folds bend the letters (`src/ui/print.js`).
+- `later/` holds the earlier one-screen home page and the old inner pages. They are not published.

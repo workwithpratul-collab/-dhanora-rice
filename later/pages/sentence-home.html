@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="%lang%" dir="%dir%">
+  <head>
+<!-- part head -->
+    <title>{{t.home}}</title>
+    <meta name="description" content="{{d.home}}" />
+    <script type="module" src="/src/home.js"></script>
+  </head>
+  <body class="home" data-up="%up%">
+<!-- part top -->
+    <main id="main">
+      <section class="hero" id="hero" aria-labelledby="h1">
+        <div class="stage" id="stage"><div class="pics"><div class="pic heap"><picture><source media="(max-width: 560px)" srcset="%up%art/rice-ir64-parboiled-5-p.webp" /><img src="%up%art/rice-ir64-parboiled-5-d.webp" alt="" width="1920" height="1080" fetchpriority="high" /></picture></div></div><div class="map"></div></div>
+        <div class="say">
+          <h1 id="h1">{{h1}} <span class="tag">{{tag}}</span></h1>
+          <p class="line" id="line">
+<!-- list line -->
+          </p>
+          <p class="hint" id="hint">{{hint}}</p>
+          <div class="act"><button type="button" class="go" id="go">{{go}}</button><p id="sum" aria-live="polite"></p></div>
+        </div>
+        <div class="panel" id="panel" role="group" hidden></div>
+      </section>
+      <nav class="ways" aria-label="{{menu}}">
+        <a href="%home%mill/"><img src="%up%art/paddy-d.webp" alt="" loading="lazy" width="1920" height="1080" /><h2>{{w.h}}</h2></a>
+        <a href="%home%checks/"><img src="%up%art/rice-ir64-raw-25-d.webp" alt="" loading="lazy" width="1920" height="1080" /><h2>{{v.h}}</h2></a>
+        <a href="%home%papers/"><img src="%up%art/yard-3-d.webp" alt="" loading="lazy" width="1920" height="1080" /><h2>{{y.h}}</h2></a>
+      </nav>
+    </main>
+<!-- part end -->
+    <dialog id="sheet" aria-labelledby="qh">
+      <div class="sheet">
+        <button type="button" class="shut" id="shut">{{q.back}}</button>
+        <div class="paper" id="paper">
+          <div class="paper-top"><p class="who">{{name}}</p><p class="tag">{{tag}}</p></div>
+          <h2 id="qh" tabindex="-1">{{q.h}}</h2>
+          <div class="paper-in"><dl id="lines"></dl><div class="mark" id="mark" aria-hidden="true"></div></div>
+          <h3>{{q.docs}}</h3><ul id="docs"></ul>
+        </div>
+        <form id="ask" novalidate>
+          <fieldset class="basis"><legend>{{q.basis}}</legend>
+            <label><input type="radio" name="basis" value="fob" /><span><b>{{i.fob}}</b> {{i.fob.t}}</span></label>
+            <label><input type="radio" name="basis" value="cif" /><span><b>{{i.cif}}</b> {{i.cif.t}}</span></label>
+          </fieldset>
+          <div class="fld"><label for="who">{{q.who}}</label><input id="who" name="who" autocomplete="organization" required aria-describedby="ewho" /><p class="err" id="ewho"></p></div>
+          <div class="fld"><label for="reach">{{q.reach}}</label><input id="reach" name="reach" autocomplete="email" inputmode="email" dir="ltr" required aria-describedby="ereach" /><p class="err" id="ereach"></p></div>
+          <label class="tick"><input type="checkbox" name="sample" id="sample" /><span>{{q.sample}}</span></label>
+          <button type="submit" class="go">{{q.send}}</button><p class="small">{{q.note}}</p>
+        </form>
+        <div class="sent" id="sent" hidden tabindex="-1"><h3></h3><p>{{q.sent.t}}</p><a class="go" href="%home%office/">{{q.see}}</a></div>
+        <div class="tools"><button type="button" id="pdf">{{q.pdf}}</button><button type="button" id="link" data-done="{{q.linked}}">{{q.link}}</button></div>
+      </div>
+    </dialog>
+  </body>
+</html>

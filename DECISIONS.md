@@ -14,3 +14,5 @@
 | An order travels as a link | Traders check with a partner before they ask. The link never holds a person's name or number |
 | Printing is done without the graphics chip | It works on every phone and computer, and in the browser tests |
 | Print on the sack stays in English | Port officers read it. The brand can be in any script |
+
+1 Jan 2027: the one-screen home page was rejected: it hid everything behind taps. Replaced by a full scrolling page. Green became red so that it never looks like the Dheer site. Inner pages wait until this page is approved.

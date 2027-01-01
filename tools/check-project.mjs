@@ -15,6 +15,7 @@ const walk = (dir) =>
       ".git",
       "dist",
       "open",
+      "later",
       "media-raw",
       "test-results",
       "playwright-report",
@@ -39,8 +40,8 @@ for (const f of files)
 const MB = 1024 * 1024;
 const budgets = [
   // what a phone needs before the rice can fall
-  ["public/art/rice-ir64-parboiled-5-p.webp", 0.2 * MB],
-  ["public/art/rice-ir64-parboiled-5-d.webp", 0.35 * MB],
+  ["public/art/farmer-p.webp", 0.2 * MB],
+  ["public/art/farmer-d.webp", 0.35 * MB],
   ["src/fonts", 0.3 * MB],
   ["public", 14 * MB],
 ];
@@ -55,8 +56,8 @@ for (const [dir, max] of budgets) {
 const RICE = ["ir64", "swarna", "sona"].flatMap((k) => ["raw", "parboiled"].flatMap((m) => [5, 15, 25, 100].map((b) => `rice-${k}-${m}-${b}`)));
 for (const f of [...["d", "p"].flatMap((k) => [...RICE, "goods-sacks", ...Array.from({ length: 20 }, (_, i) => `yard-${i + 1}`)].map((n) => `art/${n}-${k}.webp`)), "art/paddy-d.webp", "art/sacks-d.bin", "art/sacks-p.bin"])
   if (!existsSync(`public/${f}`)) problems.push(`Missing picture ${f}`);
-if (!readFileSync("pages/parts/end.html", "utf8").includes("{{concept}}")) problems.push("The concept label is gone");
-for (const f of readdirSync("pages").filter((f) => f.endsWith(".html"))) if (!readFileSync(`pages/${f}`, "utf8").includes("<!-- part end -->")) problems.push(`${f} has no concept label`);
+for (const f of ["farmer-d", "farmer-p", "mill", "port-d", "port-p", "s-1", "s-4", "s-5", "s-6"]) if (!existsSync(`public/art/${f}.webp`)) problems.push(`Missing photo ${f}`);
+for (const f of readdirSync("pages").filter((f) => f.endsWith(".html"))) if (!readFileSync(`pages/${f}`, "utf8").includes("{{concept}}")) problems.push(`${f} has no concept label`);
 
 if (problems.length) {
   console.error(problems.map((p) => `✗ ${p}`).join("\n"));

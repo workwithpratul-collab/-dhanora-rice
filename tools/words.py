@@ -7,18 +7,9 @@ skip | Skip to the page | सीधे पेज पर जाएँ | Aller à 
 menu | Menu | मेन्यू | Menu | القائمة
 close | Close | बंद करें | Fermer | إغلاق
 langs | Language | भाषा | Langue | اللغة
-n.home | Your order | आपका ऑर्डर | Votre commande | طلبك
-n.mill | The mill | मिल | Le moulin | المطحنة
-n.check | How we check | जाँच | Nos contrôles | كيف نفحص
-n.papers | Papers by port | बंदरगाह के काग़ज़ | Documents par port | مستندات كل ميناء
-n.office | For the exporter | निर्यातक के लिए | Côté exportateur | لوحة المُصدّر
-n.plain | The whole site as plain text | पूरी साइट सादे शब्दों में | Tout le site en texte simple | الموقع كله كنص بسيط
 concept | This is a concept website. Dhanora Rice is not a real company, prices are samples, and nothing you type is sent anywhere. | यह एक नमूना वेबसाइट है। धनोरा राइस असली कंपनी नहीं है, दाम नमूने हैं, और आपका लिखा कहीं नहीं भेजा जाता। | Ceci est un site de démonstration. Dhanora Rice n’est pas une vraie entreprise, les prix sont des exemples et rien de ce que vous écrivez n’est envoyé. | هذا موقع تجريبي. شركة Dhanora Rice ليست حقيقية، والأسعار أمثلة، ولا يُرسل أي شيء تكتبه.
 tag | Concept site | नमूना साइट | Site de démonstration | موقع تجريبي
 t.home | Dhanora Rice: Indian rice by the container | धनोरा राइस: कंटेनर से भारतीय चावल | Dhanora Rice : riz indien par conteneur | Dhanora Rice: أرز هندي بالحاوية
-d.home | Write your rice order in one sentence: grain, broken share, sack, your brand and your port. A concept site in four languages. | एक वाक्य में चावल का ऑर्डर: दाना, टूटे दाने, बोरी, आपका ब्रांड और बंदरगाह। चार भाषाओं में नमूना साइट। | Votre commande de riz en une phrase : grain, brisures, sac, marque et port. Un site de démonstration en quatre langues. | اكتب طلب الأرز في جملة واحدة: الحبة ونسبة الكسر والكيس وعلامتك والميناء. موقع تجريبي بأربع لغات.
-h1 | Indian non-basmati rice, milled in Raipur and sold by the container | रायपुर में तैयार भारतीय ग़ैर-बासमती चावल, कंटेनर से बिक्री | Riz indien non basmati, usiné à Raipur et vendu par conteneur | أرز هندي غير بسمتي، يُطحن في رايبور ويُباع بالحاوية
-hint | Tap any gold words to change your order. | ऑर्डर बदलने के लिए सुनहरे शब्दों पर टैप करें। | Touchez les mots dorés pour modifier votre commande. | المس الكلمات الذهبية لتغيير طلبك.
 say | Send me {boxes} of {rice}, {broken}, in {bag} printed {brand}, to {port}. | मुझे {boxes} {rice} चावल भेजिए, {broken}, {bag} में, जिन पर {brand} छपा हो, {port} तक। | Envoyez-moi {boxes} de riz {rice}, {broken}, en {bag} au nom de {brand}, à {port}. | أرسلوا لي {boxes} من أرز {rice}، {broken}، في {bag} مطبوع عليها {brand}، إلى {port}.
 box.one | {n} container | {n} कंटेनर | {n} conteneur | حاوية واحدة
 box.two | {n} containers | {n} कंटेनर | {n} conteneurs | حاويتين
@@ -126,13 +117,9 @@ q.send | Ask for this price | यह दाम पूछें | Demander ce pri
 q.pdf | Save or print the page | पन्ना सहेजें या छापें | Enregistrer ou imprimer | احفظ الصفحة أو اطبعها
 q.link | Copy a link to this order | इस ऑर्डर का लिंक कॉपी करें | Copier le lien de la commande | انسخ رابط الطلب
 q.linked | Link copied | लिंक कॉपी हो गया | Lien copié | تم نسخ الرابط
-q.back | Change the order | ऑर्डर बदलें | Modifier la commande | عدّل الطلب
 q.e.who | Please write a name. | कृपया नाम लिखें। | Écrivez un nom. | اكتب اسمًا من فضلك.
 q.e.reach | Please write an email, or a number with its country code. | कृपया ईमेल, या देश कोड के साथ नंबर लिखें। | Écrivez un e-mail, ou un numéro avec son indicatif. | اكتب بريدًا، أو رقمًا مع رمز البلد.
 q.sent | Thank you, {w} | धन्यवाद, {w} | Merci, {w} | شكرًا، {w}
-q.sent.t | A real mill would now check the freight and the papers, and answer within one working day. This is a concept, so your request stays in this browser and nobody will write to you. | असली मिल अब भाड़ा और काग़ज़ देखकर एक कामकाजी दिन में जवाब देती। यह नमूना साइट है, इसलिए आपका अनुरोध इसी ब्राउज़र में रहेगा और कोई संपर्क नहीं करेगा। | Un vrai moulin vérifierait maintenant le fret et les documents, puis répondrait sous un jour ouvré. Ceci est une démonstration : votre demande reste dans ce navigateur et personne ne vous écrira. | المطحنة الحقيقية ستراجع الآن الشحن والمستندات وترد خلال يوم عمل. هذا موقع تجريبي، فطلبك يبقى في هذا المتصفح ولن يراسلك أحد.
-q.see | See what the exporter sees | देखें निर्यातक को क्या दिखता है | Voir le côté exportateur | شاهد ما يراه المُصدّر
-q.note | In this concept nothing is sent. | इस नमूने में कुछ भेजा नहीं जाता। | Dans cette démonstration, rien n’est envoyé. | في هذا النموذج لا يُرسل شيء.
 a.invoice | Commercial invoice | व्यापारिक बीजक | Facture commerciale | الفاتورة التجارية
 a.packing | Packing list | पैकिंग सूची | Liste de colisage | قائمة التعبئة
 a.lading | Bill of lading | बिल ऑफ़ लेडिंग | Connaissement | بوليصة الشحن
@@ -151,9 +138,6 @@ a.eic | Inspection certificate for Europe (EIC) | यूरोप के लि�
 a.mill | A mill registered for the USA | अमेरिका के लिए दर्ज मिल | Un moulin enregistré pour les États-Unis | مطحنة مسجلة للولايات المتحدة
 by.we | we arrange it | हम कराते हैं | nous nous en chargeons | نحن نرتبها
 by.you | you arrange it | आप कराते हैं | à votre charge | أنت ترتبها
-t.mill | The mill | मिल | Le moulin | المطحنة
-w.h | What the mill does to your rice | मिल आपके चावल के साथ क्या करती है | Ce que le moulin fait à votre riz | ماذا تفعل المطحنة بأرزك
-w.p | Five stages, and the thing that can go wrong at each one. | पाँच चरण, और हर चरण पर क्या बिगड़ सकता है। | Cinq étapes, et ce qui peut mal tourner à chacune. | خمس مراحل، وما قد يسوء في كل منها.
 w.1 | Paddy arrives in its husk | धान छिलके समेत आता है | Le paddy arrive dans sa balle | يصل الأرز بقشره
 w.1.t | Every lorry is weighed and tested for moisture before it is unloaded. Paddy that is too wet goes back, because wet grain cracks and spoils. | हर ट्रक तौला जाता है और उतारने से पहले नमी जाँची जाती है। ज़्यादा गीला धान लौटता है, क्योंकि गीला दाना चटकता और ख़राब होता है। | Chaque camion est pesé et son humidité mesurée avant déchargement. Un paddy trop humide repart, car le grain se fend et s’abîme. | تُوزن كل شاحنة وتُقاس رطوبتها قبل التفريغ. الأرز الرطب جدًا يعود، لأن الحبة الرطبة تتشقق وتفسد.
 w.2 | Parboiled rice is steamed first | उसना चावल पहले भाप में पकता है | Le riz étuvé passe d’abord à la vapeur | الأرز المسلوق جزئيًا يُبخّر أولًا
@@ -164,11 +148,7 @@ w.4 | Weighed, filled and stitched | तौल, भराई और सिला
 w.4.t | Each sack is weighed before and after stitching. One in fifty is opened and weighed again. | हर बोरी सिलाई से पहले और बाद में तौली जाती है। पचास में एक खोलकर फिर तौली जाती है। | Chaque sac est pesé avant et après la couture. Un sur cinquante est rouvert et repesé. | يُوزن كل كيس قبل الخياطة وبعدها. ويُفتح واحد من كل خمسين ويُوزن ثانية.
 w.5 | Loaded and sealed | लदाई और सील | Chargé et scellé | يُحمّل ويُختم
 w.5.t | You get photos of the empty container, the full one and the seal number before the lorry leaves for Visakhapatnam. | ट्रक के विशाखापट्टनम निकलने से पहले आपको ख़ाली कंटेनर, भरे कंटेनर और सील नंबर की तस्वीरें मिलती हैं। | Vous recevez les photos du conteneur vide, du conteneur plein et du numéro de scellé avant le départ pour Visakhapatnam. | تصلك صور الحاوية فارغة ثم ممتلئة ورقم الختم قبل انطلاق الشاحنة إلى فيساخاباتنام.
-t.check | How we check | जाँच | Nos contrôles | كيف نفحص
 v.h | The sample you approve is the rice you get | जो नमूना आप पास करें, वही चावल मिले | L’échantillon approuvé est le riz livré | العينة التي توافق عليها هي الأرز الذي تستلمه
-v.p | Two sealed bags of your approved sample are kept until the ship is unloaded, one with you and one with us. | आपके पास किए नमूने की दो सीलबंद थैलियाँ जहाज़ ख़ाली होने तक रखी जाती हैं, एक आपके पास, एक हमारे पास। | Deux sachets scellés de l’échantillon approuvé sont conservés jusqu’au déchargement, un chez vous, un chez nous. | يُحفظ كيسان مختومان من العينة المعتمدة حتى تفريغ السفينة، واحد لديك وواحد لدينا.
-v.see | See what each grade looks like | हर ग्रेड कैसा दिखता है | À quoi ressemble chaque qualité | شاهد شكل كل درجة
-v.see.t | Computer-made pictures with the right share of broken grains in each heap. | कंप्यूटर से बनी तस्वीरें, हर ढेर में टूटे दानों का सही हिस्सा। | Images de synthèse avec la bonne part de brisures dans chaque tas. | صور مصنوعة بالحاسوب بنسبة الكسر الصحيحة في كل كومة.
 v.what | What is measured | क्या नापा जाता है | Ce qui est mesuré | ما الذي يُقاس
 v.most | At most | ज़्यादा से ज़्यादा | Au plus | الحد الأقصى
 v.how | How | कैसे | Comment | كيف
@@ -183,39 +163,71 @@ v.4 | Damaged grains | ख़राब दाने | Grains endommagés | حب�
 v.4.h | By eye, on a dark tray | काली ट्रे पर आँख से | À l’œil, sur plateau sombre | بالعين على صينية داكنة
 v.5 | Discoloured grains | बदरंग दाने | Grains décolorés | حبات متغيرة اللون
 v.5.h | Camera sorter, then by eye | कैमरे से, फिर आँख से | Trieuse optique, puis à l’œil | فارز بالكاميرا ثم بالعين
-v.rule | A grain counts as broken when less than three quarters of it is left. | दाने का तीन-चौथाई से कम हिस्सा बचे, तो वह टूटा गिना जाता है। | Un grain compte comme brisé s’il en reste moins des trois quarts. | تُعد الحبة مكسورة إذا بقي منها أقل من ثلاثة أرباعها.
-v.who | Your own inspector is welcome | आपका अपना निरीक्षक आ सकता है | Votre propre inspecteur est le bienvenu | مرحبًا بمفتشك الخاص
-v.who.t | Name any inspection company. They can stand at the stitching line and at the container door. | कोई भी निरीक्षण कंपनी बताइए। वह सिलाई की जगह और कंटेनर के दरवाज़े पर खड़ी रह सकती है। | Désignez la société d’inspection de votre choix. Elle peut se tenir à la couture et à la porte du conteneur. | سمِّ أي شركة تفتيش. يمكنها الوقوف عند خط الخياطة وباب الحاوية.
-t.papers | Papers by port | बंदरगाह के काग़ज़ | Documents par port | مستندات كل ميناء
-y.h | The papers your port asks for, and who gets them | आपका बंदरगाह कौन से काग़ज़ माँगता है, और कौन लाता है | Les documents demandés par votre port, et qui s’en charge | المستندات التي يطلبها ميناؤك، ومن يرتبها
-y.p | Checked on 31 December 2026. Rules change, so every order is checked again before we quote. | 31 दिसंबर 2026 को जाँचा गया। नियम बदलते हैं, इसलिए दाम देने से पहले हर ऑर्डर फिर जाँचा जाता है। | Vérifié le 31 décembre 2026. Les règles changent : chaque commande est revérifiée avant le devis. | رُوجعت في 31 ديسمبر 2026. القواعد تتغير، لذا يُراجع كل طلب قبل إرسال السعر.
-y.all | You get these with every order | ये हर ऑर्डर के साथ मिलते हैं | Avec chaque commande | تحصل عليها مع كل طلب
-y.more | Added for each port | हर बंदरगाह के लिए अलग से | En plus, selon le port | إضافات كل ميناء
-y.ours | What an Indian rice exporter must hold | भारतीय चावल निर्यातक के पास क्या होना चाहिए | Ce qu’un exportateur indien doit détenir | ما يجب أن يملكه مُصدّر الأرز الهندي
-y.src | Sources | स्रोत | Sources | المصادر
-y.prices | Where the sample prices come from | नमूना दाम कहाँ से आए | D’où viennent les prix indicatifs | من أين جاءت الأسعار الاسترشادية
-y.prices.t | In the week of 11 December 2026, Indian 5% broken parboiled rice was reported at $398 to $404 a tonne and white at $400 to $407, on the ship. Other grades here are samples built around those figures. | 11 दिसंबर 2026 के सप्ताह में 5% टूटा भारतीय उसना चावल जहाज़ पर $398 से $404 प्रति टन और अरवा $400 से $407 बताया गया। बाक़ी ग्रेड के दाम इन्हीं के आसपास बने नमूने हैं। | Dans la semaine du 11 décembre 2026, le riz indien étuvé 5 % était coté de 398 à 404 $ la tonne et le blanc de 400 à 407 $, à bord. Les autres qualités sont des exemples construits autour de ces chiffres. | في أسبوع 11 ديسمبر 2026 بلغ سعر الأرز الهندي المسلوق جزئيًا بكسر 5% ما بين 398 و404 دولارات للطن، والأبيض ما بين 400 و407، على السفينة. الدرجات الأخرى هنا أمثلة مبنية على هذه الأرقام.
-t.plain | Plain text | सादे शब्द | Texte simple | نص بسيط
-x.h | Dhanora Rice in plain text | धनोरा राइस, सादे शब्दों में | Dhanora Rice en texte simple | Dhanora Rice كنص بسيط
-x.how | How to order | ऑर्डर कैसे करें | Comment commander | كيف تطلب
-x.how.t | The first page is one sentence. Change the gold words to the containers, rice, broken share, sack, brand and port you want, then press Get a price. | पहला पेज एक वाक्य है। सुनहरे शब्दों में अपने कंटेनर, चावल, टूटे दाने, बोरी, ब्रांड और बंदरगाह चुनिए, फिर “दाम पूछें” दबाइए। | La première page est une phrase. Changez les mots dorés : conteneurs, riz, brisures, sac, marque et port, puis demandez un prix. | الصفحة الأولى جملة واحدة. غيّر الكلمات الذهبية: الحاويات والأرز والكسر والكيس والعلامة والميناء، ثم اطلب سعرًا.
-x.sacks | Sacks in one container | एक कंटेनर में बोरियाँ | Sacs par conteneur | الأكياس في حاوية واحدة
-t.office | Enquiry board | पूछताछ बोर्ड | Tableau des demandes | لوحة الطلبات
-f.h | Answer the biggest one first | सबसे बड़े को पहले जवाब दें | Répondez d’abord à la plus grosse | أجب عن الأكبر أولًا
-f.wait | {t} tonnes waiting for an answer | {t} टन जवाब के इंतज़ार में | {t} tonnes en attente de réponse | {t} طن بانتظار الرد
-f.new | Not answered | जवाब नहीं दिया | Sans réponse | دون رد
-f.quoted | Price sent | दाम भेजा | Prix envoyé | أُرسل السعر
-f.sample | Sample sent | नमूना भेजा | Échantillon envoyé | أُرسلت العينة
-f.won | Order won | ऑर्डर मिला | Commande gagnée | تم الفوز بالطلب
-f.lost | Not going ahead | आगे नहीं बढ़ा | Sans suite | لن يستمر
-f.time | {c} there now | वहाँ अभी {c} | {c} là-bas | الساعة هناك {c}
-f.ok | Good time to call | फ़ोन का सही समय | Bon moment pour appeler | وقت مناسب للاتصال
-f.no | Write, do not call | फ़ोन नहीं, संदेश भेजें | Écrivez plutôt | راسل ولا تتصل
-f.state | Where it stands | कहाँ तक पहुँचा | Où en est-on | الحالة
 f.t | {t} tonnes | {t} टन | {t} tonnes | {t} طن
-f.wants | Wants a sample first | पहले नमूना चाहिए | Veut d’abord un échantillon | يريد عينة أولًا
-f.note | Sample buyers, plus anything you sent from the first page. It all stays in this browser. | नमूना ख़रीदार, और जो आपने पहले पेज से भेजा। सब इसी ब्राउज़र में रहता है। | Acheteurs fictifs, plus vos envois depuis la première page. Tout reste dans ce navigateur. | مشترون للمثال، وما أرسلته من الصفحة الأولى. كله يبقى في هذا المتصفح.
-f.clear | Clear what I sent | मेरा भेजा हटाएँ | Effacer mes envois | احذف ما أرسلته
+n.about | The mill | मिल | Le moulin | المطحنة
+n.rice | Our rice | हमारा चावल | Nos riz | أرزنا
+n.steps | Field to ship | खेत से जहाज़ | Du champ au navire | من الحقل إلى السفينة
+n.brand | Your brand | आपका ब्रांड | Votre marque | علامتك
+n.ports | Ports and papers | बंदरगाह और काग़ज़ | Ports et documents | الموانئ والمستندات
+n.order | Your order | आपका ऑर्डर | Votre commande | طلبك
+n.faq | Questions | सवाल | Questions | الأسئلة
+h.1 | Rice from Chhattisgarh, by the container | छत्तीसगढ़ का चावल, कंटेनर भर | Le riz du Chhattisgarh, par conteneur | أرز تشاتيسغار بالحاوية
+h.p | Non-basmati rice, milled in Raipur, packed under your own brand and shipped to your port. | ग़ैर-बासमती चावल, रायपुर में तैयार, आपके ब्रांड में पैक और आपके बंदरगाह तक रवाना। | Riz non basmati, usiné à Raipur, ensaché à votre marque et expédié jusqu’à votre port. | أرز غير بسمتي، يُطحن في رايبور، ويُعبأ بعلامتك ويُشحن إلى مينائك.
+h.wa | Ask on WhatsApp | व्हाट्सऐप पर पूछें | Écrire sur WhatsApp | اسأل عبر واتساب
+e.1 | Smallest order | सबसे छोटा ऑर्डर | Commande minimale | أصغر طلب
+e.1.t | One container, 26 tonnes | एक कंटेनर, 26 टन | Un conteneur, 26 tonnes | حاوية واحدة، 26 طنًا
+e.2 | Loading port | लदाई का बंदरगाह | Port de chargement | ميناء التحميل
+e.2.t | Visakhapatnam, India | विशाखापट्टनम, भारत | Visakhapatnam, Inde | فيساخاباتنام، الهند
+e.3 | We write to you in | हम लिखते हैं | Nous écrivons en | نراسلك بـ
+e.3.t | English, Hindi, French or Arabic | अंग्रेज़ी, हिन्दी, फ़्रेंच या अरबी | Anglais, hindi, français ou arabe | الإنجليزية أو الهندية أو الفرنسية أو العربية
+e.4 | You get a price | दाम मिलता है | Vous recevez un prix | يصلك السعر
+e.4.t | Within one working day | एक कामकाजी दिन में | Sous un jour ouvré | خلال يوم عمل واحد
+a.h | Grown, milled and packed in one place | एक ही जगह उगा, तैयार हुआ और पैक हुआ | Cultivé, usiné et ensaché au même endroit | يُزرع ويُطحن ويُعبأ في مكان واحد
+a.p | Chhattisgarh is known in India as the bowl of rice. The mill stands in the middle of it, so the paddy travels a short way, and one team answers for it from the lorry to the ship. | छत्तीसगढ़ को धान का कटोरा कहा जाता है। मिल इसके बीच में है, इसलिए धान कम दूर चलता है, और ट्रक से जहाज़ तक एक ही टीम जवाब देती है। | En Inde, le Chhattisgarh est surnommé le bol de riz. Le moulin se trouve en son centre : le paddy voyage peu, et une seule équipe en répond, du camion au navire. | تُعرف تشاتيسغار في الهند بأنها وعاء الأرز. تقع المطحنة في وسطها، فيقطع الأرز مسافة قصيرة، ويتولى فريق واحد مسؤوليته من الشاحنة إلى السفينة.
+a.v1 | One mill, one team, one number to ring | एक मिल, एक टीम, एक ही फ़ोन नंबर | Un moulin, une équipe, un seul numéro | مطحنة واحدة وفريق واحد ورقم واحد
+a.v2 | Photos of your container, empty and full | आपके कंटेनर की तस्वीरें, ख़ाली और भरा हुआ | Les photos de votre conteneur, vide puis plein | صور حاويتك فارغة وممتلئة
+a.v3 | Your own inspector is welcome at any stage | आपका निरीक्षक किसी भी चरण पर आ सकता है | Votre inspecteur est le bienvenu à chaque étape | مفتشك مرحب به في أي مرحلة
+r.h | Four kinds of rice, up close | चार तरह का चावल, बिल्कुल पास से | Quatre riz, vus de tout près | أربعة أنواع من الأرز عن قرب
+r.p | Point at one to open it. Prices are samples, for a tonne on the ship with 5% broken. | किसी एक पर जाइए, वह खुल जाएगा। दाम नमूने हैं, 5% टूटे चावल के एक टन के लिए, जहाज़ पर। | Survolez-en un pour l’ouvrir. Prix indicatifs, la tonne à bord avec 5 % de brisures. | مرّر على أحدها ليُفتح. الأسعار استرشادية للطن على السفينة بنسبة كسر 5%.
+r.u1 | Everyday white rice. Cooks dry, and the grains stay apart. | रोज़ का सफ़ेद चावल। खिला-खिला पकता है। | Le riz blanc de tous les jours. Grains secs et détachés. | أرز أبيض لكل يوم. حباته جافة ومنفصلة بعد الطهي.
+r.u2 | For big pots and long cooking. It keeps its shape in sauce. | बड़े बर्तन और देर तक पकाने के लिए। शोरबे में भी दाना साबुत रहता है। | Pour les grandes marmites et les longues cuissons. Il se tient dans la sauce. | للقدور الكبيرة والطهي الطويل. يحافظ على شكله في الصلصة.
+r.u3 | A softer, rounder grain for daily plates. | रोज़ की थाली के लिए नरम, गोल दाना। | Un grain plus tendre et plus rond, pour l’assiette du quotidien. | حبة أطرى وأكثر استدارة للأطباق اليومية.
+r.u4 | Small, light and quick to cook. Good for shop packs. | छोटा, हल्का और जल्दी पकने वाला। दुकान के पैक के लिए अच्छा। | Petit, léger, vite cuit. Idéal en sachets de vente. | صغير وخفيف وسريع الطهي. مناسب لعبوات المتاجر.
+r.price | ${p} a tonne | ${p} प्रति टन | {p} $ la tonne | {p}$ للطن
+x.h | From the field to the ship | खेत से जहाज़ तक | Du champ jusqu’au navire | من الحقل إلى السفينة
+x.1 | The fields turn gold | खेत सुनहरे हो जाते हैं | Les champs deviennent dorés | تتحول الحقول إلى اللون الذهبي
+x.1.t | The main crop is cut from November. The mill buys paddy, which is rice still in its husk. | मुख्य फ़सल नवंबर से कटती है। मिल धान ख़रीदती है, यानी छिलके वाला चावल। | La grande récolte commence en novembre. Le moulin achète du paddy : du riz encore dans sa balle. | يبدأ حصاد الموسم الرئيسي في نوفمبر. تشتري المطحنة الأرز بقشره.
+z.h | Broken grains decide the price | दाम टूटे दानों से तय होता है | Ce sont les brisures qui font le prix | الكسر هو ما يحدد السعر
+z.p | Slide to compare. On one side 5 grains in 100 are broken, on the other 25. | खिसकाकर तुलना कीजिए। एक तरफ़ 100 में 5 दाने टूटे हैं, दूसरी तरफ़ 25। | Faites glisser pour comparer. D’un côté 5 grains brisés sur 100, de l’autre 25. | اسحب للمقارنة. في جهة 5 حبات مكسورة من كل 100، وفي الأخرى 25.
+z.l | Compare 5% and 25% broken | 5% और 25% टूटे की तुलना | Comparer 5 % et 25 % de brisures | قارن بين كسر 5% و25%
+b.h | Your name on our sacks | हमारी बोरियों पर आपका नाम | Votre nom sur nos sacs | اسمك على أكياسنا
+b.p | Type it and watch it print. 50 kg jute, 25 kg white sacks or 5 kg shop packs. | लिखिए और छपते देखिए। 50 किलो जूट, 25 किलो सफ़ेद बोरी या 5 किलो के दुकान पैक। | Écrivez-le et regardez-le s’imprimer. Jute de 50 kg, sacs blancs de 25 kg ou sachets de 5 kg. | اكتبه وشاهده يُطبع. جوت 50 كغ أو أكياس بيضاء 25 كغ أو عبوات متجر 5 كغ.
+g.h | Six ports, and what each one asks for | छह बंदरगाह, और हर एक क्या माँगता है | Six ports, et ce que chacun demande | ستة موانئ، وما يطلبه كل منها
+g.p | Point at a port to follow the ship. Papers were checked on 31 December 2026, and we check again before every quote. | किसी बंदरगाह पर जाइए और जहाज़ का रास्ता देखिए। काग़ज़ 31 दिसंबर 2026 को जाँचे गए, और हर दाम से पहले फिर जाँचते हैं। | Survolez un port pour suivre le navire. Documents vérifiés le 31 décembre 2026, puis à nouveau avant chaque devis. | مرّر على ميناء لتتبع السفينة. تم التحقق من المستندات في 31 ديسمبر 2026، ونتحقق مجددًا قبل كل عرض سعر.
+g.km | {k} km by sea | समुद्र से {k} कि.मी. | {k} km par mer | {k} كم بحرًا
+g.all | With every order | हर ऑर्डर के साथ | Avec chaque commande | مع كل طلب
+o.h | Write your order in one sentence | एक वाक्य में अपना ऑर्डर लिखिए | Votre commande en une phrase | اكتب طلبك في جملة واحدة
+o.page | See it on one page | एक पन्ने पर देखें | La voir sur une page | شاهده في صفحة واحدة
+f.h | What buyers ask us | ख़रीदार हमसे क्या पूछते हैं | Ce que les acheteurs demandent | ماذا يسألنا المشترون
+f.1 | Can I see the rice before I buy? | क्या ख़रीदने से पहले चावल देख सकते हैं? | Puis-je voir le riz avant d’acheter ? | هل يمكنني رؤية الأرز قبل الشراء؟
+f.1.t | Yes. We send a 1 kg sample. When you approve it, two sealed bags are kept until the ship is unloaded, one with you and one with us. | हाँ। हम 1 किलो का नमूना भेजते हैं। आपके पास करने पर दो सीलबंद थैलियाँ जहाज़ ख़ाली होने तक रखी जाती हैं, एक आपके पास, एक हमारे पास। | Oui. Nous envoyons un échantillon de 1 kg. Une fois approuvé, deux sachets scellés sont gardés jusqu’au déchargement : un chez vous, un chez nous. | نعم. نرسل عينة 1 كغ. وعند موافقتك نحتفظ بكيسين مختومين حتى تفريغ السفينة، واحد لديك وواحد لدينا.
+f.2 | How long until it sails? | जहाज़ कब रवाना होगा? | Combien de temps avant le départ ? | كم يستغرق حتى الإبحار؟
+f.2.t | You get a date together with the price. It depends on how soon your sack print is approved and when the next ship leaves, so we do not promise one before. | तारीख़ दाम के साथ मिलती है। यह इस पर टिकी है कि बोरी की छपाई कब पास होती है और अगला जहाज़ कब जाता है, इसलिए हम पहले वादा नहीं करते। | Vous recevez une date avec le prix. Elle dépend de la validation de l’impression des sacs et du prochain navire : nous ne la promettons pas avant. | تحصل على الموعد مع السعر. يعتمد ذلك على موعد موافقتك على طباعة الأكياس وموعد السفينة التالية، لذلك لا نعد بموعد قبل ذلك.
+f.3 | How do I pay? | भुगतान कैसे होगा? | Comment se fait le paiement ? | كيف أدفع؟
+f.3.t | Most first orders use a letter of credit, or a part in advance and the rest against the shipping papers. It is agreed in writing before anything is milled. | पहले ऑर्डर में अक्सर लेटर ऑफ़ क्रेडिट, या कुछ रक़म पहले और बाक़ी जहाज़ के काग़ज़ों पर। सब कुछ मिलिंग से पहले लिखित में तय होता है। | Le plus souvent, une première commande passe par une lettre de crédit, ou un acompte puis le solde contre les documents d’expédition. Tout est convenu par écrit avant l’usinage. | غالبًا ما تتم الطلبات الأولى باعتماد مستندي، أو بجزء مقدم والباقي مقابل مستندات الشحن. يُتفق على ذلك كتابةً قبل بدء الطحن.
+f.4 | Can I send someone to check the loading? | क्या लदाई देखने किसी को भेज सकते हैं? | Puis-je envoyer quelqu’un contrôler le chargement ? | هل يمكنني إرسال من يفحص التحميل؟
+f.4.t | Yes, any inspection company you name. They can stand at the stitching line and at the container door. | हाँ, जिस निरीक्षण कंपनी का नाम आप दें। वह सिलाई की जगह और कंटेनर के दरवाज़े पर खड़ी रह सकती है। | Oui, la société d’inspection de votre choix. Elle peut se tenir à la couture et à la porte du conteneur. | نعم، أي شركة تفتيش تختارها. يمكنها الوقوف عند خط الخياطة وعند باب الحاوية.
+f.5 | Do you sell basmati? | क्या आप बासमती बेचते हैं? | Vendez-vous du basmati ? | هل تبيعون البسمتي؟
+f.5.t | No. Basmati grows further north. We mill what grows around us, and that is where we can help you. | नहीं। बासमती उत्तर में उगता है। हम वही तैयार करते हैं जो हमारे आस-पास उगता है, और उसी में आपके काम आ सकते हैं। | Non. Le basmati pousse plus au nord. Nous usinons ce qui pousse autour de nous, et c’est là que nous pouvons vous aider. | لا. ينمو البسمتي شمالًا. نحن نطحن ما ينمو حولنا، وفي ذلك يمكننا مساعدتك.
+j.h | Tell us where to send your price | बताइए, दाम कहाँ भेजें | Où devons-nous envoyer votre prix ? | أخبرنا أين نرسل السعر
+j.now | Your order now | अभी आपका ऑर्डर | Votre commande | طلبك الآن
+j.edit | Change it | बदलें | La modifier | عدّله
+j.again | Write another | दूसरा लिखें | En écrire une autre | اكتب طلبًا آخر
+j.sent | This is a concept, so nothing was sent and nobody will write to you. A real mill would check the freight and the papers, and answer within one working day. | यह नमूना साइट है, इसलिए कुछ भेजा नहीं गया और कोई आपको नहीं लिखेगा। असली मिल भाड़ा और काग़ज़ देखकर एक कामकाजी दिन में जवाब देती। | Ceci est une démonstration : rien n’a été envoyé et personne ne vous écrira. Un vrai moulin vérifierait le fret et les documents, puis répondrait sous un jour ouvré. | هذا نموذج تجريبي، فلم يُرسل شيء ولن يراسلك أحد. المطحنة الحقيقية تتحقق من الشحن والمستندات وترد خلال يوم عمل واحد.
+u.addr | Sample address, Raipur, Chhattisgarh | नमूना पता, रायपुर, छत्तीसगढ़ | Adresse fictive, Raipur, Chhattisgarh | عنوان تجريبي، رايبور، تشاتيسغار
+u.tel | Sample number, 00000 00000 | नमूना नंबर, 00000 00000 | Numéro fictif, 00000 00000 | رقم تجريبي، 00000 00000
+u.people | The people in the photographs are generated. | तस्वीरों के लोग बनाए हुए हैं। | Les personnes sur les photos sont générées. | الأشخاص في الصور مولّدون بالحاسوب.
+hint | Tap any gold words to change your order. | ऑर्डर बदलने के लिए सुनहरे शब्दों पर टैप करें। | Touchez les mots dorés pour modifier votre commande. | المس الكلمات الذهبية لتغيير طلبك.
 """
 out = {}
 for l in W.strip().split("\n"):

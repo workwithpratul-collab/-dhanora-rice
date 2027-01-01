@@ -29,42 +29,6 @@
   "fr": "Langue",
   "ar": "اللغة"
  },
- "n.home": {
-  "en": "Your order",
-  "hi": "आपका ऑर्डर",
-  "fr": "Votre commande",
-  "ar": "طلبك"
- },
- "n.mill": {
-  "en": "The mill",
-  "hi": "मिल",
-  "fr": "Le moulin",
-  "ar": "المطحنة"
- },
- "n.check": {
-  "en": "How we check",
-  "hi": "जाँच",
-  "fr": "Nos contrôles",
-  "ar": "كيف نفحص"
- },
- "n.papers": {
-  "en": "Papers by port",
-  "hi": "बंदरगाह के काग़ज़",
-  "fr": "Documents par port",
-  "ar": "مستندات كل ميناء"
- },
- "n.office": {
-  "en": "For the exporter",
-  "hi": "निर्यातक के लिए",
-  "fr": "Côté exportateur",
-  "ar": "لوحة المُصدّر"
- },
- "n.plain": {
-  "en": "The whole site as plain text",
-  "hi": "पूरी साइट सादे शब्दों में",
-  "fr": "Tout le site en texte simple",
-  "ar": "الموقع كله كنص بسيط"
- },
  "concept": {
   "en": "This is a concept website. Dhanora Rice is not a real company, prices are samples, and nothing you type is sent anywhere.",
   "hi": "यह एक नमूना वेबसाइट है। धनोरा राइस असली कंपनी नहीं है, दाम नमूने हैं, और आपका लिखा कहीं नहीं भेजा जाता।",
@@ -82,24 +46,6 @@
   "hi": "धनोरा राइस: कंटेनर से भारतीय चावल",
   "fr": "Dhanora Rice : riz indien par conteneur",
   "ar": "Dhanora Rice: أرز هندي بالحاوية"
- },
- "d.home": {
-  "en": "Write your rice order in one sentence: grain, broken share, sack, your brand and your port. A concept site in four languages.",
-  "hi": "एक वाक्य में चावल का ऑर्डर: दाना, टूटे दाने, बोरी, आपका ब्रांड और बंदरगाह। चार भाषाओं में नमूना साइट।",
-  "fr": "Votre commande de riz en une phrase : grain, brisures, sac, marque et port. Un site de démonstration en quatre langues.",
-  "ar": "اكتب طلب الأرز في جملة واحدة: الحبة ونسبة الكسر والكيس وعلامتك والميناء. موقع تجريبي بأربع لغات."
- },
- "h1": {
-  "en": "Indian non-basmati rice, milled in Raipur and sold by the container",
-  "hi": "रायपुर में तैयार भारतीय ग़ैर-बासमती चावल, कंटेनर से बिक्री",
-  "fr": "Riz indien non basmati, usiné à Raipur et vendu par conteneur",
-  "ar": "أرز هندي غير بسمتي، يُطحن في رايبور ويُباع بالحاوية"
- },
- "hint": {
-  "en": "Tap any gold words to change your order.",
-  "hi": "ऑर्डर बदलने के लिए सुनहरे शब्दों पर टैप करें।",
-  "fr": "Touchez les mots dorés pour modifier votre commande.",
-  "ar": "المس الكلمات الذهبية لتغيير طلبك."
  },
  "say": {
   "en": "Send me {boxes} of {rice}, {broken}, in {bag} printed {brand}, to {port}.",
@@ -743,12 +689,6 @@
   "fr": "Lien copié",
   "ar": "تم نسخ الرابط"
  },
- "q.back": {
-  "en": "Change the order",
-  "hi": "ऑर्डर बदलें",
-  "fr": "Modifier la commande",
-  "ar": "عدّل الطلب"
- },
  "q.e.who": {
   "en": "Please write a name.",
   "hi": "कृपया नाम लिखें।",
@@ -766,24 +706,6 @@
   "hi": "धन्यवाद, {w}",
   "fr": "Merci, {w}",
   "ar": "شكرًا، {w}"
- },
- "q.sent.t": {
-  "en": "A real mill would now check the freight and the papers, and answer within one working day. This is a concept, so your request stays in this browser and nobody will write to you.",
-  "hi": "असली मिल अब भाड़ा और काग़ज़ देखकर एक कामकाजी दिन में जवाब देती। यह नमूना साइट है, इसलिए आपका अनुरोध इसी ब्राउज़र में रहेगा और कोई संपर्क नहीं करेगा।",
-  "fr": "Un vrai moulin vérifierait maintenant le fret et les documents, puis répondrait sous un jour ouvré. Ceci est une démonstration : votre demande reste dans ce navigateur et personne ne vous écrira.",
-  "ar": "المطحنة الحقيقية ستراجع الآن الشحن والمستندات وترد خلال يوم عمل. هذا موقع تجريبي، فطلبك يبقى في هذا المتصفح ولن يراسلك أحد."
- },
- "q.see": {
-  "en": "See what the exporter sees",
-  "hi": "देखें निर्यातक को क्या दिखता है",
-  "fr": "Voir le côté exportateur",
-  "ar": "شاهد ما يراه المُصدّر"
- },
- "q.note": {
-  "en": "In this concept nothing is sent.",
-  "hi": "इस नमूने में कुछ भेजा नहीं जाता।",
-  "fr": "Dans cette démonstration, rien n’est envoyé.",
-  "ar": "في هذا النموذج لا يُرسل شيء."
  },
  "a.invoice": {
   "en": "Commercial invoice",
@@ -893,24 +815,6 @@
   "fr": "à votre charge",
   "ar": "أنت ترتبها"
  },
- "t.mill": {
-  "en": "The mill",
-  "hi": "मिल",
-  "fr": "Le moulin",
-  "ar": "المطحنة"
- },
- "w.h": {
-  "en": "What the mill does to your rice",
-  "hi": "मिल आपके चावल के साथ क्या करती है",
-  "fr": "Ce que le moulin fait à votre riz",
-  "ar": "ماذا تفعل المطحنة بأرزك"
- },
- "w.p": {
-  "en": "Five stages, and the thing that can go wrong at each one.",
-  "hi": "पाँच चरण, और हर चरण पर क्या बिगड़ सकता है।",
-  "fr": "Cinq étapes, et ce qui peut mal tourner à chacune.",
-  "ar": "خمس مراحل، وما قد يسوء في كل منها."
- },
  "w.1": {
   "en": "Paddy arrives in its husk",
   "hi": "धान छिलके समेत आता है",
@@ -971,35 +875,11 @@
   "fr": "Vous recevez les photos du conteneur vide, du conteneur plein et du numéro de scellé avant le départ pour Visakhapatnam.",
   "ar": "تصلك صور الحاوية فارغة ثم ممتلئة ورقم الختم قبل انطلاق الشاحنة إلى فيساخاباتنام."
  },
- "t.check": {
-  "en": "How we check",
-  "hi": "जाँच",
-  "fr": "Nos contrôles",
-  "ar": "كيف نفحص"
- },
  "v.h": {
   "en": "The sample you approve is the rice you get",
   "hi": "जो नमूना आप पास करें, वही चावल मिले",
   "fr": "L’échantillon approuvé est le riz livré",
   "ar": "العينة التي توافق عليها هي الأرز الذي تستلمه"
- },
- "v.p": {
-  "en": "Two sealed bags of your approved sample are kept until the ship is unloaded, one with you and one with us.",
-  "hi": "आपके पास किए नमूने की दो सीलबंद थैलियाँ जहाज़ ख़ाली होने तक रखी जाती हैं, एक आपके पास, एक हमारे पास।",
-  "fr": "Deux sachets scellés de l’échantillon approuvé sont conservés jusqu’au déchargement, un chez vous, un chez nous.",
-  "ar": "يُحفظ كيسان مختومان من العينة المعتمدة حتى تفريغ السفينة، واحد لديك وواحد لدينا."
- },
- "v.see": {
-  "en": "See what each grade looks like",
-  "hi": "हर ग्रेड कैसा दिखता है",
-  "fr": "À quoi ressemble chaque qualité",
-  "ar": "شاهد شكل كل درجة"
- },
- "v.see.t": {
-  "en": "Computer-made pictures with the right share of broken grains in each heap.",
-  "hi": "कंप्यूटर से बनी तस्वीरें, हर ढेर में टूटे दानों का सही हिस्सा।",
-  "fr": "Images de synthèse avec la bonne part de brisures dans chaque tas.",
-  "ar": "صور مصنوعة بالحاسوب بنسبة الكسر الصحيحة في كل كومة."
  },
  "v.what": {
   "en": "What is measured",
@@ -1085,202 +965,394 @@
   "fr": "Trieuse optique, puis à l’œil",
   "ar": "فارز بالكاميرا ثم بالعين"
  },
- "v.rule": {
-  "en": "A grain counts as broken when less than three quarters of it is left.",
-  "hi": "दाने का तीन-चौथाई से कम हिस्सा बचे, तो वह टूटा गिना जाता है।",
-  "fr": "Un grain compte comme brisé s’il en reste moins des trois quarts.",
-  "ar": "تُعد الحبة مكسورة إذا بقي منها أقل من ثلاثة أرباعها."
- },
- "v.who": {
-  "en": "Your own inspector is welcome",
-  "hi": "आपका अपना निरीक्षक आ सकता है",
-  "fr": "Votre propre inspecteur est le bienvenu",
-  "ar": "مرحبًا بمفتشك الخاص"
- },
- "v.who.t": {
-  "en": "Name any inspection company. They can stand at the stitching line and at the container door.",
-  "hi": "कोई भी निरीक्षण कंपनी बताइए। वह सिलाई की जगह और कंटेनर के दरवाज़े पर खड़ी रह सकती है।",
-  "fr": "Désignez la société d’inspection de votre choix. Elle peut se tenir à la couture et à la porte du conteneur.",
-  "ar": "سمِّ أي شركة تفتيش. يمكنها الوقوف عند خط الخياطة وباب الحاوية."
- },
- "t.papers": {
-  "en": "Papers by port",
-  "hi": "बंदरगाह के काग़ज़",
-  "fr": "Documents par port",
-  "ar": "مستندات كل ميناء"
- },
- "y.h": {
-  "en": "The papers your port asks for, and who gets them",
-  "hi": "आपका बंदरगाह कौन से काग़ज़ माँगता है, और कौन लाता है",
-  "fr": "Les documents demandés par votre port, et qui s’en charge",
-  "ar": "المستندات التي يطلبها ميناؤك، ومن يرتبها"
- },
- "y.p": {
-  "en": "Checked on 31 December 2026. Rules change, so every order is checked again before we quote.",
-  "hi": "31 दिसंबर 2026 को जाँचा गया। नियम बदलते हैं, इसलिए दाम देने से पहले हर ऑर्डर फिर जाँचा जाता है।",
-  "fr": "Vérifié le 31 décembre 2026. Les règles changent : chaque commande est revérifiée avant le devis.",
-  "ar": "رُوجعت في 31 ديسمبر 2026. القواعد تتغير، لذا يُراجع كل طلب قبل إرسال السعر."
- },
- "y.all": {
-  "en": "You get these with every order",
-  "hi": "ये हर ऑर्डर के साथ मिलते हैं",
-  "fr": "Avec chaque commande",
-  "ar": "تحصل عليها مع كل طلب"
- },
- "y.more": {
-  "en": "Added for each port",
-  "hi": "हर बंदरगाह के लिए अलग से",
-  "fr": "En plus, selon le port",
-  "ar": "إضافات كل ميناء"
- },
- "y.ours": {
-  "en": "What an Indian rice exporter must hold",
-  "hi": "भारतीय चावल निर्यातक के पास क्या होना चाहिए",
-  "fr": "Ce qu’un exportateur indien doit détenir",
-  "ar": "ما يجب أن يملكه مُصدّر الأرز الهندي"
- },
- "y.src": {
-  "en": "Sources",
-  "hi": "स्रोत",
-  "fr": "Sources",
-  "ar": "المصادر"
- },
- "y.prices": {
-  "en": "Where the sample prices come from",
-  "hi": "नमूना दाम कहाँ से आए",
-  "fr": "D’où viennent les prix indicatifs",
-  "ar": "من أين جاءت الأسعار الاسترشادية"
- },
- "y.prices.t": {
-  "en": "In the week of 11 December 2026, Indian 5% broken parboiled rice was reported at $398 to $404 a tonne and white at $400 to $407, on the ship. Other grades here are samples built around those figures.",
-  "hi": "11 दिसंबर 2026 के सप्ताह में 5% टूटा भारतीय उसना चावल जहाज़ पर $398 से $404 प्रति टन और अरवा $400 से $407 बताया गया। बाक़ी ग्रेड के दाम इन्हीं के आसपास बने नमूने हैं।",
-  "fr": "Dans la semaine du 11 décembre 2026, le riz indien étuvé 5 % était coté de 398 à 404 $ la tonne et le blanc de 400 à 407 $, à bord. Les autres qualités sont des exemples construits autour de ces chiffres.",
-  "ar": "في أسبوع 11 ديسمبر 2026 بلغ سعر الأرز الهندي المسلوق جزئيًا بكسر 5% ما بين 398 و404 دولارات للطن، والأبيض ما بين 400 و407، على السفينة. الدرجات الأخرى هنا أمثلة مبنية على هذه الأرقام."
- },
- "t.plain": {
-  "en": "Plain text",
-  "hi": "सादे शब्द",
-  "fr": "Texte simple",
-  "ar": "نص بسيط"
- },
- "x.h": {
-  "en": "Dhanora Rice in plain text",
-  "hi": "धनोरा राइस, सादे शब्दों में",
-  "fr": "Dhanora Rice en texte simple",
-  "ar": "Dhanora Rice كنص بسيط"
- },
- "x.how": {
-  "en": "How to order",
-  "hi": "ऑर्डर कैसे करें",
-  "fr": "Comment commander",
-  "ar": "كيف تطلب"
- },
- "x.how.t": {
-  "en": "The first page is one sentence. Change the gold words to the containers, rice, broken share, sack, brand and port you want, then press Get a price.",
-  "hi": "पहला पेज एक वाक्य है। सुनहरे शब्दों में अपने कंटेनर, चावल, टूटे दाने, बोरी, ब्रांड और बंदरगाह चुनिए, फिर “दाम पूछें” दबाइए।",
-  "fr": "La première page est une phrase. Changez les mots dorés : conteneurs, riz, brisures, sac, marque et port, puis demandez un prix.",
-  "ar": "الصفحة الأولى جملة واحدة. غيّر الكلمات الذهبية: الحاويات والأرز والكسر والكيس والعلامة والميناء، ثم اطلب سعرًا."
- },
- "x.sacks": {
-  "en": "Sacks in one container",
-  "hi": "एक कंटेनर में बोरियाँ",
-  "fr": "Sacs par conteneur",
-  "ar": "الأكياس في حاوية واحدة"
- },
- "t.office": {
-  "en": "Enquiry board",
-  "hi": "पूछताछ बोर्ड",
-  "fr": "Tableau des demandes",
-  "ar": "لوحة الطلبات"
- },
- "f.h": {
-  "en": "Answer the biggest one first",
-  "hi": "सबसे बड़े को पहले जवाब दें",
-  "fr": "Répondez d’abord à la plus grosse",
-  "ar": "أجب عن الأكبر أولًا"
- },
- "f.wait": {
-  "en": "{t} tonnes waiting for an answer",
-  "hi": "{t} टन जवाब के इंतज़ार में",
-  "fr": "{t} tonnes en attente de réponse",
-  "ar": "{t} طن بانتظار الرد"
- },
- "f.new": {
-  "en": "Not answered",
-  "hi": "जवाब नहीं दिया",
-  "fr": "Sans réponse",
-  "ar": "دون رد"
- },
- "f.quoted": {
-  "en": "Price sent",
-  "hi": "दाम भेजा",
-  "fr": "Prix envoyé",
-  "ar": "أُرسل السعر"
- },
- "f.sample": {
-  "en": "Sample sent",
-  "hi": "नमूना भेजा",
-  "fr": "Échantillon envoyé",
-  "ar": "أُرسلت العينة"
- },
- "f.won": {
-  "en": "Order won",
-  "hi": "ऑर्डर मिला",
-  "fr": "Commande gagnée",
-  "ar": "تم الفوز بالطلب"
- },
- "f.lost": {
-  "en": "Not going ahead",
-  "hi": "आगे नहीं बढ़ा",
-  "fr": "Sans suite",
-  "ar": "لن يستمر"
- },
- "f.time": {
-  "en": "{c} there now",
-  "hi": "वहाँ अभी {c}",
-  "fr": "{c} là-bas",
-  "ar": "الساعة هناك {c}"
- },
- "f.ok": {
-  "en": "Good time to call",
-  "hi": "फ़ोन का सही समय",
-  "fr": "Bon moment pour appeler",
-  "ar": "وقت مناسب للاتصال"
- },
- "f.no": {
-  "en": "Write, do not call",
-  "hi": "फ़ोन नहीं, संदेश भेजें",
-  "fr": "Écrivez plutôt",
-  "ar": "راسل ولا تتصل"
- },
- "f.state": {
-  "en": "Where it stands",
-  "hi": "कहाँ तक पहुँचा",
-  "fr": "Où en est-on",
-  "ar": "الحالة"
- },
  "f.t": {
   "en": "{t} tonnes",
   "hi": "{t} टन",
   "fr": "{t} tonnes",
   "ar": "{t} طن"
  },
- "f.wants": {
-  "en": "Wants a sample first",
-  "hi": "पहले नमूना चाहिए",
-  "fr": "Veut d’abord un échantillon",
-  "ar": "يريد عينة أولًا"
+ "n.about": {
+  "en": "The mill",
+  "hi": "मिल",
+  "fr": "Le moulin",
+  "ar": "المطحنة"
  },
- "f.note": {
-  "en": "Sample buyers, plus anything you sent from the first page. It all stays in this browser.",
-  "hi": "नमूना ख़रीदार, और जो आपने पहले पेज से भेजा। सब इसी ब्राउज़र में रहता है।",
-  "fr": "Acheteurs fictifs, plus vos envois depuis la première page. Tout reste dans ce navigateur.",
-  "ar": "مشترون للمثال، وما أرسلته من الصفحة الأولى. كله يبقى في هذا المتصفح."
+ "n.rice": {
+  "en": "Our rice",
+  "hi": "हमारा चावल",
+  "fr": "Nos riz",
+  "ar": "أرزنا"
  },
- "f.clear": {
-  "en": "Clear what I sent",
-  "hi": "मेरा भेजा हटाएँ",
-  "fr": "Effacer mes envois",
-  "ar": "احذف ما أرسلته"
+ "n.steps": {
+  "en": "Field to ship",
+  "hi": "खेत से जहाज़",
+  "fr": "Du champ au navire",
+  "ar": "من الحقل إلى السفينة"
+ },
+ "n.brand": {
+  "en": "Your brand",
+  "hi": "आपका ब्रांड",
+  "fr": "Votre marque",
+  "ar": "علامتك"
+ },
+ "n.ports": {
+  "en": "Ports and papers",
+  "hi": "बंदरगाह और काग़ज़",
+  "fr": "Ports et documents",
+  "ar": "الموانئ والمستندات"
+ },
+ "n.order": {
+  "en": "Your order",
+  "hi": "आपका ऑर्डर",
+  "fr": "Votre commande",
+  "ar": "طلبك"
+ },
+ "n.faq": {
+  "en": "Questions",
+  "hi": "सवाल",
+  "fr": "Questions",
+  "ar": "الأسئلة"
+ },
+ "h.1": {
+  "en": "Rice from Chhattisgarh, by the container",
+  "hi": "छत्तीसगढ़ का चावल, कंटेनर भर",
+  "fr": "Le riz du Chhattisgarh, par conteneur",
+  "ar": "أرز تشاتيسغار بالحاوية"
+ },
+ "h.p": {
+  "en": "Non-basmati rice, milled in Raipur, packed under your own brand and shipped to your port.",
+  "hi": "ग़ैर-बासमती चावल, रायपुर में तैयार, आपके ब्रांड में पैक और आपके बंदरगाह तक रवाना।",
+  "fr": "Riz non basmati, usiné à Raipur, ensaché à votre marque et expédié jusqu’à votre port.",
+  "ar": "أرز غير بسمتي، يُطحن في رايبور، ويُعبأ بعلامتك ويُشحن إلى مينائك."
+ },
+ "h.wa": {
+  "en": "Ask on WhatsApp",
+  "hi": "व्हाट्सऐप पर पूछें",
+  "fr": "Écrire sur WhatsApp",
+  "ar": "اسأل عبر واتساب"
+ },
+ "e.1": {
+  "en": "Smallest order",
+  "hi": "सबसे छोटा ऑर्डर",
+  "fr": "Commande minimale",
+  "ar": "أصغر طلب"
+ },
+ "e.1.t": {
+  "en": "One container, 26 tonnes",
+  "hi": "एक कंटेनर, 26 टन",
+  "fr": "Un conteneur, 26 tonnes",
+  "ar": "حاوية واحدة، 26 طنًا"
+ },
+ "e.2": {
+  "en": "Loading port",
+  "hi": "लदाई का बंदरगाह",
+  "fr": "Port de chargement",
+  "ar": "ميناء التحميل"
+ },
+ "e.2.t": {
+  "en": "Visakhapatnam, India",
+  "hi": "विशाखापट्टनम, भारत",
+  "fr": "Visakhapatnam, Inde",
+  "ar": "فيساخاباتنام، الهند"
+ },
+ "e.3": {
+  "en": "We write to you in",
+  "hi": "हम लिखते हैं",
+  "fr": "Nous écrivons en",
+  "ar": "نراسلك بـ"
+ },
+ "e.3.t": {
+  "en": "English, Hindi, French or Arabic",
+  "hi": "अंग्रेज़ी, हिन्दी, फ़्रेंच या अरबी",
+  "fr": "Anglais, hindi, français ou arabe",
+  "ar": "الإنجليزية أو الهندية أو الفرنسية أو العربية"
+ },
+ "e.4": {
+  "en": "You get a price",
+  "hi": "दाम मिलता है",
+  "fr": "Vous recevez un prix",
+  "ar": "يصلك السعر"
+ },
+ "e.4.t": {
+  "en": "Within one working day",
+  "hi": "एक कामकाजी दिन में",
+  "fr": "Sous un jour ouvré",
+  "ar": "خلال يوم عمل واحد"
+ },
+ "a.h": {
+  "en": "Grown, milled and packed in one place",
+  "hi": "एक ही जगह उगा, तैयार हुआ और पैक हुआ",
+  "fr": "Cultivé, usiné et ensaché au même endroit",
+  "ar": "يُزرع ويُطحن ويُعبأ في مكان واحد"
+ },
+ "a.p": {
+  "en": "Chhattisgarh is known in India as the bowl of rice. The mill stands in the middle of it, so the paddy travels a short way, and one team answers for it from the lorry to the ship.",
+  "hi": "छत्तीसगढ़ को धान का कटोरा कहा जाता है। मिल इसके बीच में है, इसलिए धान कम दूर चलता है, और ट्रक से जहाज़ तक एक ही टीम जवाब देती है।",
+  "fr": "En Inde, le Chhattisgarh est surnommé le bol de riz. Le moulin se trouve en son centre : le paddy voyage peu, et une seule équipe en répond, du camion au navire.",
+  "ar": "تُعرف تشاتيسغار في الهند بأنها وعاء الأرز. تقع المطحنة في وسطها، فيقطع الأرز مسافة قصيرة، ويتولى فريق واحد مسؤوليته من الشاحنة إلى السفينة."
+ },
+ "a.v1": {
+  "en": "One mill, one team, one number to ring",
+  "hi": "एक मिल, एक टीम, एक ही फ़ोन नंबर",
+  "fr": "Un moulin, une équipe, un seul numéro",
+  "ar": "مطحنة واحدة وفريق واحد ورقم واحد"
+ },
+ "a.v2": {
+  "en": "Photos of your container, empty and full",
+  "hi": "आपके कंटेनर की तस्वीरें, ख़ाली और भरा हुआ",
+  "fr": "Les photos de votre conteneur, vide puis plein",
+  "ar": "صور حاويتك فارغة وممتلئة"
+ },
+ "a.v3": {
+  "en": "Your own inspector is welcome at any stage",
+  "hi": "आपका निरीक्षक किसी भी चरण पर आ सकता है",
+  "fr": "Votre inspecteur est le bienvenu à chaque étape",
+  "ar": "مفتشك مرحب به في أي مرحلة"
+ },
+ "r.h": {
+  "en": "Four kinds of rice, up close",
+  "hi": "चार तरह का चावल, बिल्कुल पास से",
+  "fr": "Quatre riz, vus de tout près",
+  "ar": "أربعة أنواع من الأرز عن قرب"
+ },
+ "r.p": {
+  "en": "Point at one to open it. Prices are samples, for a tonne on the ship with 5% broken.",
+  "hi": "किसी एक पर जाइए, वह खुल जाएगा। दाम नमूने हैं, 5% टूटे चावल के एक टन के लिए, जहाज़ पर।",
+  "fr": "Survolez-en un pour l’ouvrir. Prix indicatifs, la tonne à bord avec 5 % de brisures.",
+  "ar": "مرّر على أحدها ليُفتح. الأسعار استرشادية للطن على السفينة بنسبة كسر 5%."
+ },
+ "r.u1": {
+  "en": "Everyday white rice. Cooks dry, and the grains stay apart.",
+  "hi": "रोज़ का सफ़ेद चावल। खिला-खिला पकता है।",
+  "fr": "Le riz blanc de tous les jours. Grains secs et détachés.",
+  "ar": "أرز أبيض لكل يوم. حباته جافة ومنفصلة بعد الطهي."
+ },
+ "r.u2": {
+  "en": "For big pots and long cooking. It keeps its shape in sauce.",
+  "hi": "बड़े बर्तन और देर तक पकाने के लिए। शोरबे में भी दाना साबुत रहता है।",
+  "fr": "Pour les grandes marmites et les longues cuissons. Il se tient dans la sauce.",
+  "ar": "للقدور الكبيرة والطهي الطويل. يحافظ على شكله في الصلصة."
+ },
+ "r.u3": {
+  "en": "A softer, rounder grain for daily plates.",
+  "hi": "रोज़ की थाली के लिए नरम, गोल दाना।",
+  "fr": "Un grain plus tendre et plus rond, pour l’assiette du quotidien.",
+  "ar": "حبة أطرى وأكثر استدارة للأطباق اليومية."
+ },
+ "r.u4": {
+  "en": "Small, light and quick to cook. Good for shop packs.",
+  "hi": "छोटा, हल्का और जल्दी पकने वाला। दुकान के पैक के लिए अच्छा।",
+  "fr": "Petit, léger, vite cuit. Idéal en sachets de vente.",
+  "ar": "صغير وخفيف وسريع الطهي. مناسب لعبوات المتاجر."
+ },
+ "r.price": {
+  "en": "${p} a tonne",
+  "hi": "${p} प्रति टन",
+  "fr": "{p} $ la tonne",
+  "ar": "{p}$ للطن"
+ },
+ "x.h": {
+  "en": "From the field to the ship",
+  "hi": "खेत से जहाज़ तक",
+  "fr": "Du champ jusqu’au navire",
+  "ar": "من الحقل إلى السفينة"
+ },
+ "x.1": {
+  "en": "The fields turn gold",
+  "hi": "खेत सुनहरे हो जाते हैं",
+  "fr": "Les champs deviennent dorés",
+  "ar": "تتحول الحقول إلى اللون الذهبي"
+ },
+ "x.1.t": {
+  "en": "The main crop is cut from November. The mill buys paddy, which is rice still in its husk.",
+  "hi": "मुख्य फ़सल नवंबर से कटती है। मिल धान ख़रीदती है, यानी छिलके वाला चावल।",
+  "fr": "La grande récolte commence en novembre. Le moulin achète du paddy : du riz encore dans sa balle.",
+  "ar": "يبدأ حصاد الموسم الرئيسي في نوفمبر. تشتري المطحنة الأرز بقشره."
+ },
+ "z.h": {
+  "en": "Broken grains decide the price",
+  "hi": "दाम टूटे दानों से तय होता है",
+  "fr": "Ce sont les brisures qui font le prix",
+  "ar": "الكسر هو ما يحدد السعر"
+ },
+ "z.p": {
+  "en": "Slide to compare. On one side 5 grains in 100 are broken, on the other 25.",
+  "hi": "खिसकाकर तुलना कीजिए। एक तरफ़ 100 में 5 दाने टूटे हैं, दूसरी तरफ़ 25।",
+  "fr": "Faites glisser pour comparer. D’un côté 5 grains brisés sur 100, de l’autre 25.",
+  "ar": "اسحب للمقارنة. في جهة 5 حبات مكسورة من كل 100، وفي الأخرى 25."
+ },
+ "z.l": {
+  "en": "Compare 5% and 25% broken",
+  "hi": "5% और 25% टूटे की तुलना",
+  "fr": "Comparer 5 % et 25 % de brisures",
+  "ar": "قارن بين كسر 5% و25%"
+ },
+ "b.h": {
+  "en": "Your name on our sacks",
+  "hi": "हमारी बोरियों पर आपका नाम",
+  "fr": "Votre nom sur nos sacs",
+  "ar": "اسمك على أكياسنا"
+ },
+ "b.p": {
+  "en": "Type it and watch it print. 50 kg jute, 25 kg white sacks or 5 kg shop packs.",
+  "hi": "लिखिए और छपते देखिए। 50 किलो जूट, 25 किलो सफ़ेद बोरी या 5 किलो के दुकान पैक।",
+  "fr": "Écrivez-le et regardez-le s’imprimer. Jute de 50 kg, sacs blancs de 25 kg ou sachets de 5 kg.",
+  "ar": "اكتبه وشاهده يُطبع. جوت 50 كغ أو أكياس بيضاء 25 كغ أو عبوات متجر 5 كغ."
+ },
+ "g.h": {
+  "en": "Six ports, and what each one asks for",
+  "hi": "छह बंदरगाह, और हर एक क्या माँगता है",
+  "fr": "Six ports, et ce que chacun demande",
+  "ar": "ستة موانئ، وما يطلبه كل منها"
+ },
+ "g.p": {
+  "en": "Point at a port to follow the ship. Papers were checked on 31 December 2026, and we check again before every quote.",
+  "hi": "किसी बंदरगाह पर जाइए और जहाज़ का रास्ता देखिए। काग़ज़ 31 दिसंबर 2026 को जाँचे गए, और हर दाम से पहले फिर जाँचते हैं।",
+  "fr": "Survolez un port pour suivre le navire. Documents vérifiés le 31 décembre 2026, puis à nouveau avant chaque devis.",
+  "ar": "مرّر على ميناء لتتبع السفينة. تم التحقق من المستندات في 31 ديسمبر 2026، ونتحقق مجددًا قبل كل عرض سعر."
+ },
+ "g.km": {
+  "en": "{k} km by sea",
+  "hi": "समुद्र से {k} कि.मी.",
+  "fr": "{k} km par mer",
+  "ar": "{k} كم بحرًا"
+ },
+ "g.all": {
+  "en": "With every order",
+  "hi": "हर ऑर्डर के साथ",
+  "fr": "Avec chaque commande",
+  "ar": "مع كل طلب"
+ },
+ "o.h": {
+  "en": "Write your order in one sentence",
+  "hi": "एक वाक्य में अपना ऑर्डर लिखिए",
+  "fr": "Votre commande en une phrase",
+  "ar": "اكتب طلبك في جملة واحدة"
+ },
+ "o.page": {
+  "en": "See it on one page",
+  "hi": "एक पन्ने पर देखें",
+  "fr": "La voir sur une page",
+  "ar": "شاهده في صفحة واحدة"
+ },
+ "f.h": {
+  "en": "What buyers ask us",
+  "hi": "ख़रीदार हमसे क्या पूछते हैं",
+  "fr": "Ce que les acheteurs demandent",
+  "ar": "ماذا يسألنا المشترون"
+ },
+ "f.1": {
+  "en": "Can I see the rice before I buy?",
+  "hi": "क्या ख़रीदने से पहले चावल देख सकते हैं?",
+  "fr": "Puis-je voir le riz avant d’acheter ?",
+  "ar": "هل يمكنني رؤية الأرز قبل الشراء؟"
+ },
+ "f.1.t": {
+  "en": "Yes. We send a 1 kg sample. When you approve it, two sealed bags are kept until the ship is unloaded, one with you and one with us.",
+  "hi": "हाँ। हम 1 किलो का नमूना भेजते हैं। आपके पास करने पर दो सीलबंद थैलियाँ जहाज़ ख़ाली होने तक रखी जाती हैं, एक आपके पास, एक हमारे पास।",
+  "fr": "Oui. Nous envoyons un échantillon de 1 kg. Une fois approuvé, deux sachets scellés sont gardés jusqu’au déchargement : un chez vous, un chez nous.",
+  "ar": "نعم. نرسل عينة 1 كغ. وعند موافقتك نحتفظ بكيسين مختومين حتى تفريغ السفينة، واحد لديك وواحد لدينا."
+ },
+ "f.2": {
+  "en": "How long until it sails?",
+  "hi": "जहाज़ कब रवाना होगा?",
+  "fr": "Combien de temps avant le départ ?",
+  "ar": "كم يستغرق حتى الإبحار؟"
+ },
+ "f.2.t": {
+  "en": "You get a date together with the price. It depends on how soon your sack print is approved and when the next ship leaves, so we do not promise one before.",
+  "hi": "तारीख़ दाम के साथ मिलती है। यह इस पर टिकी है कि बोरी की छपाई कब पास होती है और अगला जहाज़ कब जाता है, इसलिए हम पहले वादा नहीं करते।",
+  "fr": "Vous recevez une date avec le prix. Elle dépend de la validation de l’impression des sacs et du prochain navire : nous ne la promettons pas avant.",
+  "ar": "تحصل على الموعد مع السعر. يعتمد ذلك على موعد موافقتك على طباعة الأكياس وموعد السفينة التالية، لذلك لا نعد بموعد قبل ذلك."
+ },
+ "f.3": {
+  "en": "How do I pay?",
+  "hi": "भुगतान कैसे होगा?",
+  "fr": "Comment se fait le paiement ?",
+  "ar": "كيف أدفع؟"
+ },
+ "f.3.t": {
+  "en": "Most first orders use a letter of credit, or a part in advance and the rest against the shipping papers. It is agreed in writing before anything is milled.",
+  "hi": "पहले ऑर्डर में अक्सर लेटर ऑफ़ क्रेडिट, या कुछ रक़म पहले और बाक़ी जहाज़ के काग़ज़ों पर। सब कुछ मिलिंग से पहले लिखित में तय होता है।",
+  "fr": "Le plus souvent, une première commande passe par une lettre de crédit, ou un acompte puis le solde contre les documents d’expédition. Tout est convenu par écrit avant l’usinage.",
+  "ar": "غالبًا ما تتم الطلبات الأولى باعتماد مستندي، أو بجزء مقدم والباقي مقابل مستندات الشحن. يُتفق على ذلك كتابةً قبل بدء الطحن."
+ },
+ "f.4": {
+  "en": "Can I send someone to check the loading?",
+  "hi": "क्या लदाई देखने किसी को भेज सकते हैं?",
+  "fr": "Puis-je envoyer quelqu’un contrôler le chargement ?",
+  "ar": "هل يمكنني إرسال من يفحص التحميل؟"
+ },
+ "f.4.t": {
+  "en": "Yes, any inspection company you name. They can stand at the stitching line and at the container door.",
+  "hi": "हाँ, जिस निरीक्षण कंपनी का नाम आप दें। वह सिलाई की जगह और कंटेनर के दरवाज़े पर खड़ी रह सकती है।",
+  "fr": "Oui, la société d’inspection de votre choix. Elle peut se tenir à la couture et à la porte du conteneur.",
+  "ar": "نعم، أي شركة تفتيش تختارها. يمكنها الوقوف عند خط الخياطة وعند باب الحاوية."
+ },
+ "f.5": {
+  "en": "Do you sell basmati?",
+  "hi": "क्या आप बासमती बेचते हैं?",
+  "fr": "Vendez-vous du basmati ?",
+  "ar": "هل تبيعون البسمتي؟"
+ },
+ "f.5.t": {
+  "en": "No. Basmati grows further north. We mill what grows around us, and that is where we can help you.",
+  "hi": "नहीं। बासमती उत्तर में उगता है। हम वही तैयार करते हैं जो हमारे आस-पास उगता है, और उसी में आपके काम आ सकते हैं।",
+  "fr": "Non. Le basmati pousse plus au nord. Nous usinons ce qui pousse autour de nous, et c’est là que nous pouvons vous aider.",
+  "ar": "لا. ينمو البسمتي شمالًا. نحن نطحن ما ينمو حولنا، وفي ذلك يمكننا مساعدتك."
+ },
+ "j.h": {
+  "en": "Tell us where to send your price",
+  "hi": "बताइए, दाम कहाँ भेजें",
+  "fr": "Où devons-nous envoyer votre prix ?",
+  "ar": "أخبرنا أين نرسل السعر"
+ },
+ "j.now": {
+  "en": "Your order now",
+  "hi": "अभी आपका ऑर्डर",
+  "fr": "Votre commande",
+  "ar": "طلبك الآن"
+ },
+ "j.edit": {
+  "en": "Change it",
+  "hi": "बदलें",
+  "fr": "La modifier",
+  "ar": "عدّله"
+ },
+ "j.again": {
+  "en": "Write another",
+  "hi": "दूसरा लिखें",
+  "fr": "En écrire une autre",
+  "ar": "اكتب طلبًا آخر"
+ },
+ "j.sent": {
+  "en": "This is a concept, so nothing was sent and nobody will write to you. A real mill would check the freight and the papers, and answer within one working day.",
+  "hi": "यह नमूना साइट है, इसलिए कुछ भेजा नहीं गया और कोई आपको नहीं लिखेगा। असली मिल भाड़ा और काग़ज़ देखकर एक कामकाजी दिन में जवाब देती।",
+  "fr": "Ceci est une démonstration : rien n’a été envoyé et personne ne vous écrira. Un vrai moulin vérifierait le fret et les documents, puis répondrait sous un jour ouvré.",
+  "ar": "هذا نموذج تجريبي، فلم يُرسل شيء ولن يراسلك أحد. المطحنة الحقيقية تتحقق من الشحن والمستندات وترد خلال يوم عمل واحد."
+ },
+ "u.addr": {
+  "en": "Sample address, Raipur, Chhattisgarh",
+  "hi": "नमूना पता, रायपुर, छत्तीसगढ़",
+  "fr": "Adresse fictive, Raipur, Chhattisgarh",
+  "ar": "عنوان تجريبي، رايبور، تشاتيسغار"
+ },
+ "u.tel": {
+  "en": "Sample number, 00000 00000",
+  "hi": "नमूना नंबर, 00000 00000",
+  "fr": "Numéro fictif, 00000 00000",
+  "ar": "رقم تجريبي، 00000 00000"
+ },
+ "u.people": {
+  "en": "The people in the photographs are generated.",
+  "hi": "तस्वीरों के लोग बनाए हुए हैं।",
+  "fr": "Les personnes sur les photos sont générées.",
+  "ar": "الأشخاص في الصور مولّدون بالحاسوب."
+ },
+ "hint": {
+  "en": "Tap any gold words to change your order.",
+  "hi": "ऑर्डर बदलने के लिए सुनहरे शब्दों पर टैप करें।",
+  "fr": "Touchez les mots dorés pour modifier votre commande.",
+  "ar": "المس الكلمات الذهبية لتغيير طلبك."
  }
 }

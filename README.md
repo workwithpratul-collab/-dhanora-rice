@@ -1,10 +1,10 @@
 # Dhanora Rice (concept)
 
-A concept website, order builder and enquiry board for a fictional rice exporter in Raipur, in English, Hindi, French and Arabic. Every picture is a 3D render made for this project.
+A concept website and order builder for a fictional rice exporter in Raipur, in English, Hindi, French and Arabic. The people are generated photographs, the rice and sacks are 3D renders made for this project.
 
 **Live:** https://workwithpratul-collab.github.io/-dhanora-rice/
 
-The first page is one sentence: *Send me 2 containers of parboiled IR-64, 5% broken, in 50 kg jute sacks printed YOUR BRAND, to Cotonou.* Tap any gold words and the picture answers: the grain, the broken share, your name printing on the sacks, containers you can count, the way by sea and the papers that port asks for. It ends as one page that can be printed, sent as a link or asked for.
+One long page: the farmer and the field, the mill, four kinds of rice, field to ship, what broken grains do to the price, your name on the sacks, six ports with their papers, and an order written as one sentence.
 
 ## Run it
 
@@ -26,6 +26,7 @@ Pushing to `main` runs every check and then publishes.
 | `src/domain/rice.js` | Rice, limits, sacks, ports, papers, enquiries. No page access, always tested |
 | `src/ui/stage.js` | The one picture behind the sentence, and the map |
 | `src/ui/print.js` | Prints the buyer's name on the cloth of the sacks |
+| `src/ui/world.js`, `src/ui/move.js` | The map of six ports, and everything that moves |
 | `src/home.js` | The sentence, the choices and the order page |
 | `tools/words.py` | Every word in four languages. Run it after a change |
 | `tools/fonts.py` | Cuts the fonts to the letters in use. Run it after new words |

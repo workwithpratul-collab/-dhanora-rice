@@ -1,10 +1,9 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test } from "@playwright/test";
 
-const LANGS = ["", "hi/", "fr/", "ar/"], PAGES = ["", "mill/", "checks/", "papers/", "plain/", "office/"].flatMap((p) => LANGS.map((l) => l + p));
-const PARTS = ["boxes", "rice", "broken", "bag", "brand", "port"];
-/** @param {import("@playwright/test").Page} page */
-const watch = (page) => {
+const LANGS = ["", "hi/", "fr/", "ar/"], CHOICES = ["boxes", "rice", "broken", "bag", "brand", "port"], PARTS = ["mill", "rice", "steps", "checks", "brand", "ports", "order", "questions"];
+/** @typedef {import("@playwright/test").Page} Page */
+const watch = (/** @type {Page} */ page) => {
   /** @type {string[]} */
   const bad = [];
   page.on("pageerror", (e) => bad.push(String(e)));
@@ -12,137 +11,136 @@ const watch = (page) => {
   page.on("response", (r) => r.status() >= 400 && bad.push(`${r.status()} ${r.url()}`));
   return bad;
 };
-/** @param {import("@playwright/test").Page} page @param {string} k */
-const slot = (page, k) => page.locator(`.slot[data-part="${k}"]`);
-const axe = async (/** @type {import("@playwright/test").Page} */ page) => (await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21aa", "wcag22aa"]).analyze()).violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target).join(" ")}`);
-for (const p of PAGES)
-  test(`/${p} loads clean, fits and is accessible`, async ({ page }) => {
+const slot = (/** @type {Page} */ page, /** @type {string} */ k) => page.locator(`.slot[data-part="${k}"]`);
+const wide = (/** @type {Page} */ page) => page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
+const axe = async (/** @type {Page} */ page) => (await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21aa", "wcag22aa"]).analyze()).violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target).join(" ")}`);
+const still = (/** @type {Page} */ page) => page.emulateMedia({ reducedMotion: "reduce" });
+for (const l of LANGS) {
+  test(`/${l} loads clean, fits and is accessible`, async ({ page }) => {
     const bad = watch(page);
-    await page.emulateMedia({ reducedMotion: "reduce" });
-    await page.goto(`./${p}`);
+    await still(page);
+    await page.goto(`./${l}`);
     await page.waitForLoadState("networkidle");
-    expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0);
+    await expect.poll(() => wide(page)).toBeLessThanOrEqual(0);
     await expect(page.locator("h1")).toHaveCount(1);
     await expect(page.locator(".end")).toContainText(/concept website|नमूना वेबसाइट|démonstration|موقع تجريبي/);
     expect(await axe(page)).toEqual([]);
     expect(bad).toEqual([]);
   });
-for (const l of LANGS)
-  test(`every choice opens, fits and is accessible in /${l}`, async ({ page }) => {
-    await page.emulateMedia({ reducedMotion: "reduce" });
+  test(`everything in /${l} appears by scrolling alone, at every width`, async ({ page }) => {
+    test.setTimeout(90000);
+    const bad = watch(page);
     await page.goto(`./${l}`);
-    for (const k of PARTS) {
+    await expect(page.locator("#doors")).toHaveCount(0, { timeout: 15000 });
+    for (const s of PARTS) {
+      const h = page.locator(`#${s} h2`).first();
+      await h.evaluate((e) => window.scrollTo({ top: e.getBoundingClientRect().top + window.scrollY - window.innerHeight * 0.4, behavior: "instant" }));
+      await expect(h).toHaveClass(/in/);
+    }
+    for (const [w, h] of [[320, 640], [768, 1024], [1024, 640], [1920, 1080]]) {
+      await page.setViewportSize({ width: w, height: h });
+      await expect.poll(() => wide(page), { message: String(w) }).toBeLessThanOrEqual(0);
+    }
+    expect(bad).toEqual([]);
+  });
+  test(`every choice opens and fits in /${l}`, async ({ page }) => {
+    await still(page);
+    await page.goto(`./${l}`);
+    for (const k of CHOICES) {
       await slot(page, k).click();
-      const panel = page.locator("#panel");
-      await expect(panel).toBeVisible();
-      // the choices are on the screen, nothing covers them, and the sentence stays above them
+      await expect(page.locator("#panel")).toBeVisible();
+      await page.locator("#order").evaluate((e) => window.scrollTo({ top: e.getBoundingClientRect().top + window.scrollY, behavior: "instant" }));
       await expect
         .poll(() =>
           page.evaluate(() => {
-            const P = /** @type {HTMLElement} */ (document.querySelector("#panel")), H = /** @type {HTMLElement} */ (document.querySelector("#hero")).getBoundingClientRect().bottom;
-            const hidden = [...P.querySelectorAll("button:not(:disabled), input")].filter((b) => /** @type {HTMLElement} */ (b).offsetParent).filter((b) => { const r = b.getBoundingClientRect(), e = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2); return r.bottom > H + 1 || !(e && (b.contains(e) || b.closest("label")?.contains(e))); }).length;
-            const line = /** @type {HTMLElement} */ (document.querySelector("#line")).getBoundingClientRect().bottom;
-            return { hidden, over: line > P.getBoundingClientRect().top, wide: document.documentElement.scrollWidth > innerWidth };
-          }),
-        )
-        .toEqual({ hidden: 0, over: false, wide: false });
-      expect(await axe(page)).toEqual([]);
+            const P = /** @type {HTMLElement} */ (document.querySelector("#panel")), H = /** @type {HTMLElement} */ (document.querySelector("#order")).getBoundingClientRect().bottom, line = /** @type {HTMLElement} */ (document.querySelector("#line")).getBoundingClientRect().bottom, p = P.getBoundingClientRect();
+            return { out: p.bottom > H + 1, over: line > p.top, wide: document.documentElement.scrollWidth > innerWidth };
+          }), { message: k })
+        .toEqual({ out: false, over: false, wide: false });
     }
+    expect(await axe(page)).toEqual([]);
   });
-test("the sentence, the sacks and the price follow every choice", async ({ page }) => {
-  const bad = watch(page);
+}
+test("the sentence, the picture and the price follow every choice", async ({ page }) => {
+  await still(page);
   await page.goto("./");
+  await page.locator("#order").scrollIntoViewIfNeeded();
+  await expect(page.locator(".pic").last()).toHaveAttribute("data-name", "yard-2", { timeout: 15000 });
   await slot(page, "boxes").click();
   await page.locator(".count button").last().click();
   await expect(slot(page, "boxes")).toHaveText("3 containers");
   await expect(page.locator(".pic").last()).toHaveAttribute("data-name", "yard-3");
-  await page.locator(".on").click();
+  await page.locator("#panel .on").click();
   await page.locator('[name="made"][value="raw"]').check();
-  await page.locator('[name="kind"][value="sona"]').check();
-  await expect(slot(page, "rice")).toHaveText("white Sona Masuri");
-  await page.locator(".on").click();
-  await page.locator('[name="broken"][value="100"]').check();
-  await expect(page.locator(".pic").last()).toHaveAttribute("data-name", "rice-sona-raw-100");
-  await page.locator(".on").click();
-  await page.locator('[name="bag"][value="25"]').check();
-  await page.locator(".on").click();
-  await page.locator("#brand").fill("test brand");
-  await expect(slot(page, "brand")).toHaveText("TEST BRAND");
-  // the name really is on the cloth
-  await expect.poll(() => page.evaluate(() => { const c = /** @type {HTMLCanvasElement|null} */ (document.querySelector(".pic:last-child canvas")); if (!c) return 0; const D = /** @type {CanvasRenderingContext2D} */ (c.getContext("2d")).getImageData(0, 0, c.width, c.height).data; let n = 0; for (let i = 3; i < D.length; i += 4) n += +(D[i] > 100); return n; })).toBeGreaterThan(500);
-  await page.locator(".on").click();
-  await page.locator('[name="port"][value="jeddah"]').check();
-  await expect(page.locator(".about")).toContainText("Saudi food authority");
-  await expect(page.locator(".map svg")).toHaveAttribute("aria-label", /Jeddah/);
-  await page.locator(".on").click();
-  await expect(page.locator("#lines")).toContainText("3,120 × 25 kg");
-  await expect(page.locator("#lines")).toContainText("Broken rice only");
-  await expect(page.locator("#docs .extra")).toContainText("SFDA");
-  expect(bad).toEqual([]);
-});
-test("an order is checked, sent and lands on the board", async ({ page }) => {
-  await page.goto("./#4~ir64~raw~15~50~other~cif~TEST NAME~Test Harbour");
-  await expect(page.locator("#line")).toHaveText(/4 containers of white IR-64, 15% broken, in 50 kg jute sacks printed TEST NAME, to Test Harbour\./);
-  await page.locator("#go").click();
-  expect(await axe(page)).toEqual([]);
-  await expect(page.locator('#ask [value="cif"]')).toBeChecked();
-  await page.locator("#ask .go").click();
-  await expect(page.locator("#ewho")).toContainText("name");
-  await expect(page.locator("#who")).toBeFocused();
-  await page.locator("#who").fill("Test Trader");
-  await page.locator("#reach").fill("trader@example.com");
-  await page.locator("#sample").check();
-  await page.locator("#ask .go").click();
-  await expect(page.locator("#sent")).toContainText("nobody will write to you");
-  await page.locator("#sent a").click();
-  const l = page.locator(".lead", { hasText: "Test Trader" });
-  await expect(l).toContainText("104 tonnes");
-  await expect(l).toContainText("Test Harbour, CIF");
-  await expect(l).toContainText("Wants a sample first");
-  await l.locator("select").selectOption("quoted");
-  await page.reload();
-  await expect(page.locator(".lead", { hasText: "Test Trader" }).locator("select")).toHaveValue("quoted");
-  await page.locator("#clear").click();
-  await expect(page.locator(".lead", { hasText: "Test Trader" })).toHaveCount(0);
-});
-test("changing language keeps the order", async ({ page }) => {
-  await page.goto("./");
-  await slot(page, "boxes").click();
-  await page.locator(".count button").last().click();
-  await page.locator("#lang").selectOption({ label: "العربية" });
-  await expect(page.locator("html")).toHaveAttribute("dir", "rtl");
-  await expect(slot(page, "boxes")).toHaveText("3 حاويات");
-});
-test("it can all be done with the keyboard", async ({ page, isMobile }) => {
-  test.skip(isMobile);
-  await page.goto("./");
-  await slot(page, "broken").focus();
-  await page.keyboard.press("Enter");
-  await expect(page.locator('[name="broken"]:checked')).toBeFocused();
-  await page.keyboard.press("ArrowRight");
-  await expect(slot(page, "broken")).toHaveText("15% broken");
+  await expect(slot(page, "rice")).toHaveText("white IR-64");
+  await expect(page.locator("#sum")).toContainText("78 tonnes");
+  await expect(page.locator("#now")).toContainText("3 containers of white IR-64");
+  await slot(page, "port").click();
+  await page.locator('[name="port"][value="mombasa"]').check();
+  await expect(page.locator(".about")).toContainText("Kenya");
   await page.keyboard.press("Escape");
-  await expect(slot(page, "broken")).toBeFocused();
   await expect(page.locator("#panel")).toBeHidden();
+  await page.reload();
+  await expect(slot(page, "port")).toHaveText("Mombasa");
 });
-test("the picture never climbs into the words", async ({ page, isMobile }) => {
-  await page.emulateMedia({ reducedMotion: "reduce" });
-  for (const [w, h] of isMobile ? [[360, 640], [390, 750], [430, 932]] : [[1366, 640], [1440, 900], [1920, 1000], [768, 1024], [1024, 768]]) {
-    await page.setViewportSize({ width: w, height: h });
-    await page.goto("./#20~ir64~raw~5~50~cotonou~fob~~");
-    await slot(page, "boxes").click();
-    await expect(page.locator(".pic").last()).toHaveAttribute("data-name", "yard-20");
-    // the top container of the stack, worked out from the picture's own numbers
-    await expect.poll(() => page.evaluate((p) => { const b = /** @type {HTMLElement} */ (document.querySelector(".pic:last-child")).getBoundingClientRect(), t = p ? 0.2 + (5 * 2.61) / Math.max(13.05 / 0.42, 27.4) : 0.12 + 0.41; return b.bottom - b.height * t - /** @type {HTMLElement} */ (document.querySelector("#line")).getBoundingClientRect().bottom; }, w <= 560), `${w}x${h}`).toBeGreaterThan(-2);
+test("a name typed beside the sacks reaches the sacks, the sentence and the order page", async ({ page }) => {
+  await still(page);
+  await page.goto("./");
+  await page.locator("#mark-in").fill("golden field");
+  await expect(page.locator("#sacks canvas")).toBeVisible();
+  const ink = () => page.locator("#sacks canvas").evaluate((c) => { const e = /** @type {HTMLCanvasElement} */ (c), d = /** @type {CanvasRenderingContext2D} */ (e.getContext("2d")).getImageData(0, 0, e.width, e.height).data; let n = 0; for (let i = 3; i < d.length; i += 4) n += d[i] > 40 ? 1 : 0; return n; });
+  await expect.poll(ink).toBeGreaterThan(2000);
+  await expect(slot(page, "brand")).toHaveText("GOLDEN FIELD");
+  await page.locator("#one").click();
+  await expect(page.locator("#lines")).toContainText("GOLDEN FIELD");
+  await expect(page.locator("#docs")).toContainText("Cargo tracking note");
+  await page.locator("#shut").click();
+  await expect(page.locator("#sheet")).toBeHidden();
+});
+test("a shared link brings the order back, in every language", async ({ page }) => {
+  await still(page);
+  for (const l of LANGS) {
+    await page.goto(`./${l}#5~sona~raw~15~25~jebelali~fob~PEARL~`);
+    await expect(slot(page, "brand")).toHaveText("PEARL");
+    await page.goto("about:blank");
   }
 });
-test("the menu on a phone opens, closes and gives focus back", async ({ page, isMobile }) => {
-  test.skip(!isMobile);
+test("ports lead the map, rice bins open, the two heaps can be compared", async ({ page }) => {
+  await still(page);
   await page.goto("./");
-  const b = page.locator(".open-menu");
-  await b.click();
+  await page.locator('[data-port="houston"] button').click();
+  await expect(page.locator('[data-port="houston"]')).toHaveClass(/on/);
+  await expect(page.locator(".way.on")).toHaveCount(1);
+  await page.locator(".bin").nth(3).click();
+  await expect(page.locator(".bin.on")).toHaveCount(1);
+  await expect(page.locator(".bin").nth(3).locator(".more")).toBeVisible();
+  await page.locator("#split input").fill("80");
+  expect(await page.locator("#split").evaluate((e) => e.style.getPropertyValue("--c"))).toBe("0.8");
+});
+test("a price can be asked for, and mistakes are explained", async ({ page }) => {
+  await still(page);
+  await page.goto("./");
+  await page.locator(".hero .btn").first().click();
+  await expect(page.locator("#order")).toBeInViewport();
+  await page.locator("#go").click();
+  await page.locator("#ask .btn").click();
+  await expect(page.locator("#who")).toBeFocused();
+  await page.locator("#who").fill("Sample Foods");
+  await page.locator("#reach").fill("abc");
+  await page.locator("#ask .btn").click();
+  await expect(page.locator("#ereach")).toContainText("country code");
+  await page.locator("#reach").fill("+229 01 00 00 00 00");
+  await page.locator("#ask .btn").click();
+  await expect(page.locator("#sent")).toContainText("Thank you, Sample Foods");
+  await expect(page.locator("#sent")).toContainText("nothing was sent");
+});
+test("the menu on a small screen opens, closes and gives focus back", async ({ page }) => {
+  test.skip((page.viewportSize()?.width ?? 0) > 1248, "the links are always there");
+  await still(page);
+  await page.goto("./");
+  await page.locator("#burger").click();
   await expect(page.locator("#menu a").first()).toBeVisible();
   await page.keyboard.press("Escape");
   await expect(page.locator("#menu a").first()).toBeHidden();
-  await expect(b).toBeFocused();
+  await expect(page.locator("#burger")).toBeFocused();
 });

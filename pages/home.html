@@ -1,54 +1,150 @@
 <!doctype html>
 <html lang="%lang%" dir="%dir%">
   <head>
-<!-- part head -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#a8232c" />
     <title>{{t.home}}</title>
-    <meta name="description" content="{{d.home}}" />
+    <meta name="description" content="{{h.p}}" />
+    <link rel="icon" href="%up%icon.svg" type="image/svg+xml" />
+    <!-- list alternates -->
+    <link rel="preload" as="image" href="%up%art/farmer-p.webp" media="(max-aspect-ratio: 4/5)" />
+    <link rel="preload" as="image" href="%up%art/farmer-d.webp" media="(min-aspect-ratio: 4/5)" />
+    <link rel="stylesheet" href="/src/styles/home.css" />
+    <meta property="og:title" content="{{t.home}}" />
+    <meta property="og:description" content="{{h.p}}" />
+    <meta property="og:image" content="https://workwithpratul-collab.github.io/-dhanora-rice/art/share.jpg" />
+    <meta property="og:type" content="website" />
+    <script>
+      // things may only hide before they appear if this script is there to bring them back
+      document.documentElement.classList.add("js");
+      try {
+        if (!sessionStorage.getItem("dhanora.met") && !location.hash && !matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("shut");
+        sessionStorage.setItem("dhanora.met", "1");
+      } catch {}
+    </script>
     <script type="module" src="/src/home.js"></script>
   </head>
-  <body class="home" data-up="%up%">
-<!-- part top -->
+  <body data-up="%up%">
+    <div class="doors" id="doors" aria-hidden="true"><i><b>DHANORA</b></i><i><b>RICE</b></i></div>
+    <a class="skip" href="#main">{{skip}}</a>
+    <header class="top" id="top">
+      <a class="name" href="%home%"><svg viewBox="0 0 24 34" aria-hidden="true"><path d="M12 33V15M12 15C7 12 7 5 12 1c5 4 5 11 0 14ZM11 23C5 23 2 19 2 13c6 0 9 4 9 10ZM13 23c6 0 9-4 9-10-6 0-9 4-9 10Z" /></svg><span>{{name}}</span></a>
+      <nav id="menu" aria-label="{{menu}}"><a href="#mill">{{n.about}}</a><a href="#rice">{{n.rice}}</a><a href="#steps">{{n.steps}}</a><a href="#brand">{{n.brand}}</a><a href="#ports">{{n.ports}}</a><a href="#questions">{{n.faq}}</a></nav>
+      <label class="lang"><span class="hide">{{langs}}</span><select id="lang">
+<!-- list langs -->
+      </select></label>
+      <a class="btn small" href="#order"><span>{{go}}</span></a>
+      <button type="button" class="burger" id="burger" aria-expanded="false" aria-controls="menu" data-open="{{menu}}" data-close="{{close}}"><i></i><i></i><span class="hide">{{menu}}</span></button>
+    </header>
     <main id="main">
-      <section class="hero" id="hero" aria-labelledby="h1">
-        <div class="stage" id="stage"><div class="pics"><div class="pic heap"><picture><source media="(max-width: 560px)" srcset="%up%art/rice-ir64-parboiled-5-p.webp" /><img src="%up%art/rice-ir64-parboiled-5-d.webp" alt="" width="1920" height="1080" fetchpriority="high" /></picture></div></div><div class="map"></div></div>
-        <div class="say">
-          <h1 id="h1">{{h1}} <span class="tag">{{tag}}</span></h1>
+      <section class="hero" id="hero">
+        <div class="shot"><picture><source media="(max-aspect-ratio: 4/5)" srcset="%up%art/farmer-p.webp" /><img src="%up%art/farmer-d.webp" alt="" width="1672" height="941" fetchpriority="high" /></picture></div>
+        <div class="say"><h1 class="bold">{{h.1}}</h1><p class="lead up">{{h.p}}</p>
+          <p class="acts up"><a class="btn" href="#order"><span>{{go}}</span></a> <a class="btn line" href="#price"><span>{{h.wa}}</span></a></p><p class="tag up">{{tag}}</p></div>
+      </section>
+
+      <section class="facts" aria-label="{{name}}"><ul>
+<!-- list facts -->
+      </ul></section>
+
+      <section class="mill pad" id="mill" aria-labelledby="h-mill">
+        <div class="lift"><img src="%up%art/mill.webp" alt="" loading="lazy" width="1536" height="1024" /></div>
+        <div class="txt"><h2 class="bold" id="h-mill">{{a.h}}</h2><p class="up">{{a.p}}</p><ul class="up"><li>{{a.v1}}</li><li>{{a.v2}}</li><li>{{a.v3}}</li></ul></div>
+      </section>
+
+      <section class="kinds" id="rice" aria-labelledby="h-rice">
+        <div class="head"><h2 class="bold" id="h-rice">{{r.h}}</h2><p class="up">{{r.p}}</p></div>
+        <ul class="bins" id="bins">
+<!-- list kinds -->
+        </ul>
+      </section>
+
+      <section class="steps" id="steps" aria-labelledby="h-steps">
+        <h2 class="bold" id="h-steps">{{x.h}}</h2>
+        <ol>
+<!-- list steps -->
+        </ol>
+      </section>
+
+      <section class="check pad" id="checks" aria-labelledby="h-check">
+        <div class="head"><h2 class="bold" id="h-check">{{z.h}}</h2><p class="up">{{z.p}}</p></div>
+        <div class="split lift" id="split"><img src="%up%art/rice-ir64-raw-25-d.webp" alt="" loading="lazy" width="1920" height="1080" /><img src="%up%art/rice-ir64-raw-5-d.webp" alt="" loading="lazy" width="1920" height="1080" /><b>5%</b><b>25%</b><input type="range" min="4" max="96" value="50" aria-label="{{z.l}}" /><i aria-hidden="true"></i></div>
+        <div class="same"><div><h3>{{v.h}}</h3></div>
+<!-- list limits -->
+        </div>
+      </section>
+
+      <section class="brand" id="brand" aria-labelledby="h-brand">
+        <div class="top-row"><h2 class="bold" id="h-brand">{{b.h}}</h2><div class="up"><p>{{b.p}}</p><div class="fld"><label for="mark-in">{{brand.l}}</label><input id="mark-in" maxlength="18" autocomplete="off" spellcheck="false" dir="auto" placeholder="{{s.brand}}" /></div></div></div>
+        <div class="sacks" id="sacks"><picture><source media="(max-width: 560px)" srcset="%up%art/goods-sacks-p.webp" /><img src="%up%art/goods-sacks-d.webp" alt="" loading="lazy" width="1920" height="1080" /></picture></div>
+      </section>
+
+      <section class="ports pad" id="ports" aria-labelledby="h-ports">
+        <div class="head"><h2 class="bold" id="h-ports">{{g.h}}</h2><p class="up">{{g.p}}</p></div>
+        <div class="world" id="world"></div>
+        <ul class="docs" id="docs-list">
+<!-- list ports -->
+        </ul>
+        <p class="all"><b>{{g.all}}:</b> <!-- list all --></p>
+      </section>
+
+      <section class="order" id="order" aria-labelledby="h-order">
+        <div class="stage" id="stage"><div class="pics"></div><div class="map"></div></div>
+        <div class="say" id="order-say">
+          <h2 class="bold" id="h-order">{{o.h}}</h2>
           <p class="line" id="line">
 <!-- list line -->
           </p>
           <p class="hint" id="hint">{{hint}}</p>
-          <div class="act"><button type="button" class="go" id="go">{{go}}</button><p id="sum" aria-live="polite"></p></div>
+          <div class="act"><a class="btn gold" id="go" href="#price"><span>{{go}}</span></a><button type="button" class="btn line" id="one"><span>{{o.page}}</span></button><p id="sum" aria-live="polite"></p></div>
         </div>
         <div class="panel" id="panel" role="group" hidden></div>
       </section>
-      <nav class="ways" aria-label="{{menu}}">
-        <a href="%home%mill/"><img src="%up%art/paddy-d.webp" alt="" loading="lazy" width="1920" height="1080" /><h2>{{w.h}}</h2></a>
-        <a href="%home%checks/"><img src="%up%art/rice-ir64-raw-25-d.webp" alt="" loading="lazy" width="1920" height="1080" /><h2>{{v.h}}</h2></a>
-        <a href="%home%papers/"><img src="%up%art/yard-3-d.webp" alt="" loading="lazy" width="1920" height="1080" /><h2>{{y.h}}</h2></a>
-      </nav>
+
+      <section class="faq pad" id="questions" aria-labelledby="h-faq">
+        <h2 class="bold" id="h-faq">{{f.h}}</h2>
+        <dl>
+<!-- list asks -->
+        </dl>
+      </section>
+
+      <section class="price" id="price" aria-labelledby="h-price">
+        <div class="shot"><picture><source media="(max-aspect-ratio: 4/5)" srcset="%up%art/port-p.webp" /><img src="%up%art/port-d.webp" alt="" loading="lazy" width="1672" height="941" /></picture></div>
+        <div class="sheet-in"><h2 id="h-price">{{j.h}}</h2>
+          <p class="now"><b>{{j.now}}:</b> <span id="now"></span> <a href="#order">{{j.edit}}</a></p>
+          <form id="ask" novalidate>
+            <fieldset class="basis"><legend>{{q.basis}}</legend>
+              <label><input type="radio" name="basis" value="fob" checked /><span><b>{{i.fob}}</b> {{i.fob.t}}</span></label>
+              <label><input type="radio" name="basis" value="cif" /><span><b>{{i.cif}}</b> {{i.cif.t}}</span></label>
+            </fieldset>
+            <div class="fld"><label for="who">{{q.who}}</label><input id="who" name="who" autocomplete="organization" required aria-describedby="ewho" /><p class="err" id="ewho"></p></div>
+            <div class="fld"><label for="reach">{{q.reach}}</label><input id="reach" name="reach" autocomplete="email" inputmode="email" dir="ltr" required aria-describedby="ereach" /><p class="err" id="ereach"></p></div>
+            <label class="tick"><input type="checkbox" name="sample" id="sample" /><span>{{q.sample}}</span></label>
+            <button type="submit" class="btn"><span>{{q.send}}</span></button>
+          </form>
+          <div class="sent" id="sent" hidden tabindex="-1"><h3></h3><p>{{j.sent}}</p><button type="button" class="btn" id="again"><span>{{j.again}}</span></button></div>
+        </div>
+      </section>
     </main>
-<!-- part end -->
+    <footer class="end">
+      <div class="cols"><p class="name big"><svg viewBox="0 0 24 34" aria-hidden="true"><path d="M12 33V15M12 15C7 12 7 5 12 1c5 4 5 11 0 14ZM11 23C5 23 2 19 2 13c6 0 9 4 9 10ZM13 23c6 0 9-4 9-10-6 0-9 4-9 10Z" /></svg><span>{{name}}</span></p>
+        <nav aria-label="{{menu}}"><a href="#mill">{{n.about}}</a><a href="#rice">{{n.rice}}</a><a href="#steps">{{n.steps}}</a><a href="#brand">{{n.brand}}</a><a href="#ports">{{n.ports}}</a><a href="#order">{{n.order}}</a></nav>
+        <p class="addr"><span>{{u.addr}}</span><span dir="auto">{{u.tel}}</span></p>
+        <p class="tongues">
+<!-- list tongues -->
+        </p></div>
+      <p>{{concept}} {{u.people}}</p>
+    </footer>
     <dialog id="sheet" aria-labelledby="qh">
-      <div class="sheet">
-        <button type="button" class="shut" id="shut">{{q.back}}</button>
+      <div class="sheet"><p class="tools"><button type="button" id="pdf">{{q.pdf}}</button><button type="button" id="link" data-done="{{q.linked}}">{{q.link}}</button><button type="button" id="shut">{{close}}</button></p>
         <div class="paper" id="paper">
           <div class="paper-top"><p class="who">{{name}}</p><p class="tag">{{tag}}</p></div>
           <h2 id="qh" tabindex="-1">{{q.h}}</h2>
           <div class="paper-in"><dl id="lines"></dl><div class="mark" id="mark" aria-hidden="true"></div></div>
           <h3>{{q.docs}}</h3><ul id="docs"></ul>
         </div>
-        <form id="ask" novalidate>
-          <fieldset class="basis"><legend>{{q.basis}}</legend>
-            <label><input type="radio" name="basis" value="fob" /><span><b>{{i.fob}}</b> {{i.fob.t}}</span></label>
-            <label><input type="radio" name="basis" value="cif" /><span><b>{{i.cif}}</b> {{i.cif.t}}</span></label>
-          </fieldset>
-          <div class="fld"><label for="who">{{q.who}}</label><input id="who" name="who" autocomplete="organization" required aria-describedby="ewho" /><p class="err" id="ewho"></p></div>
-          <div class="fld"><label for="reach">{{q.reach}}</label><input id="reach" name="reach" autocomplete="email" inputmode="email" dir="ltr" required aria-describedby="ereach" /><p class="err" id="ereach"></p></div>
-          <label class="tick"><input type="checkbox" name="sample" id="sample" /><span>{{q.sample}}</span></label>
-          <button type="submit" class="go">{{q.send}}</button><p class="small">{{q.note}}</p>
-        </form>
-        <div class="sent" id="sent" hidden tabindex="-1"><h3></h3><p>{{q.sent.t}}</p><a class="go" href="%home%office/">{{q.see}}</a></div>
-        <div class="tools"><button type="button" id="pdf">{{q.pdf}}</button><button type="button" id="link" data-done="{{q.linked}}">{{q.link}}</button></div>
       </div>
     </dialog>
   </body>

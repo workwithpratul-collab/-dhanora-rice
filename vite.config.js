@@ -18,7 +18,7 @@ const letters = {
     order: /** @type {const} */ ("post"),
     handler(/** @type {string} */ html, /** @type {any} */ ctx) {
       const up = "../".repeat(ctx.path.split("/").length - 2) || "./";
-      const names = Object.keys(ctx.bundle ?? {}).filter((n) => (ctx.path.includes("hi/") ? /(khand-hi-700|mukta-hi-400).*woff2$/ : /(khand-en-700|mukta-en-400).*woff2$/).test(n));
+      const names = Object.keys(ctx.bundle ?? {}).filter((n) => (ctx.path.includes("hi/") ? /anek-hi.*woff2$/ : /anek-en.*woff2$/).test(n));
       return html.replace("</title>", `</title>${names.map((f) => `\n    <link rel="preload" as="font" type="font/woff2" crossorigin href="${up}${f}">`).join("")}`);
     },
   },
