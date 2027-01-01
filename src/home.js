@@ -279,6 +279,7 @@ mark.value = o.brand;
 mark.addEventListener("input", () => {
   o = { ...o, brand: clean(mark.value, MAX_NAME).toUpperCase() };
   write();
+  wet = true;
   dye();
   if (live && (last === "brand" || last === "bag")) stage.set(last, o);
 });
